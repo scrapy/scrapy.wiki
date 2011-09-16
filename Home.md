@@ -1,4 +1,4 @@
-Welcome to the Scrapy wiki!
+## Getting started
 
 If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html). The information on this wiki should be considered complementary to the [official documentation](http://doc.scrapy.org/).
 
@@ -7,6 +7,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 * [Scrapy homepage](http://scrapy.org)
 * [Scrapy documentation](http://doc.scrapy.org)
 * [Scrapy snippets](http://snippets.scrapy.org)
+* [Old wiki](http://dev.scrapy.org) (kept for reference purposes)
 
 ## Release Notes
 
