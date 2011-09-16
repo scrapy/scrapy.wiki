@@ -8,3 +8,4 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 * [[Scrapy 0.14 release notes]]
 * [[Scrapy 0.12 release notes]]
+* [[Scrapy 0.10 release notes]]
