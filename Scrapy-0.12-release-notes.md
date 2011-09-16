@@ -1,6 +1,8 @@
 # Scrapy 0.12 Release Notes
 
-This document summarizes the changes introduced in [milestone:0.12 Scrapy 0.12].
+This document summarizes the changes introduced in Scrapy 0.12.
+
+The numbers in parenthesis (#NNN) reference tickets in the old issue tracker (Trac) available at http://dev.scrapy.org
 
 ## New features and improvements
 
