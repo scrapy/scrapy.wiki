@@ -4,8 +4,9 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 **NOTE:** This wiki is being moved from the [old Trac wiki](http://dev.scrapy.org).
 
-### Release notes
+## Release Notes
 
 * [[Scrapy 0.14 release notes]]
 * [[Scrapy 0.12 release notes]]
 * [[Scrapy 0.10 release notes]]
+* [[Scrapy 0.9 release notes]]
