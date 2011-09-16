@@ -7,3 +7,4 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 ### Release notes
 
 * [[Scrapy 0.14 release notes]]
+* [[Scrapy 0.12 release notes]]
