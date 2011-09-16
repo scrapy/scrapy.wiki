@@ -2,7 +2,11 @@ Welcome to the Scrapy wiki!
 
 If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html). The information on this wiki should be considered complementary to the [official documentation](http://doc.scrapy.org/).
 
-**NOTE:** This wiki is being moved from the [old Trac wiki](http://dev.scrapy.org).
+## Useful links
+
+* [Scrapy homepage](http://scrapy.org)
+* [Scrapy documentation](http://doc.scrapy.org)
+* [Scrapy snippets](http://snippets.scrapy.org)
 
 ## Release Notes
 
