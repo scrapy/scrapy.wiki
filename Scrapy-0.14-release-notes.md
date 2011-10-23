@@ -1,5 +1,6 @@
-This document summarizes the changes introduced in [milestone:0.14 Scrapy 0.14].
+This document summarizes the changes introduced in Scrapy 0.14.
 
+ * added `-o` option to `scrapy crawl`, a shortcut for dumping scraped items into a file (or standard output using `-`)
  * removed `CONCURRENT_SPIDERS` setting (use scrapyd maxproc instead) (r2789)
  * Added support for passing custom settings to Scrapyd `schedule.json` api (r2779, r2783)
  * Removed (undocumented) spider context extension (from scrapy.contrib.spidercontext) (r2780)
