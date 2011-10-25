@@ -1,7 +1,4 @@
-
 This document summarizes the changes introduced in Scrapy 0.14.
-
-Numbers like `rNNNN` refer to the revision number of the change in the old Mercurial repo, before Scrapy moved to git.
 
 ## New features and settings
 
