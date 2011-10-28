@@ -2,6 +2,7 @@ This document summarizes the changes introduced in Scrapy 0.14.
 
 ## New features and settings
 
+ * Support for [AJAX crawleable urls](http://code.google.com/web/ajaxcrawling/docs/getting-started.html)
  * New persistent scheduler that stores requests on disk, allowing to suspend and resume crawls ([r2737](http://hg.scrapy.org/scrapy/changeset/2737))
  * added `-o` option to `scrapy crawl`, a shortcut for dumping scraped items into a file (or standard output using `-`)
  * Added support for passing custom settings to Scrapyd `schedule.json` api ([r2779](http://hg.scrapy.org/scrapy/changeset/2779), [r2783](http://hg.scrapy.org/scrapy/changeset/2783))
