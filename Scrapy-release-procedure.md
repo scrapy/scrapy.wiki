@@ -28,6 +28,10 @@ $ git push
  * Enable the new version to be built in readthedocs
  * Set the new version as default
 
+## Snippets
+
+ * Add versions to snippets.scrapy.org (`cab/models.py`)
+
 ## Home page
 
  * Update [download](http://scrapy.org/download/) and [documentation](http://scrapy.org/doc/) pages
