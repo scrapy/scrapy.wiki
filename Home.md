@@ -16,3 +16,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 * [[Scrapy 0.10 release notes]]
 * [[Scrapy 0.9 release notes]]
 * [[Scrapy 0.8 release notes]]
+
+## Developer documentation
+
+* [[Scrapy Release Procedure]]
