@@ -1,0 +1,41 @@
+# Scrapy Release Procedure
+
+This page outlines the procedure used to release a new (major/minor) version of Scrapy. Micro/patch versions are published automatically.
+
+## Version and git branch
+
+Here is an example, assuming we are releasing 0.14:
+
+<pre>
+# edit scrapy/__init__.py and modify version to 0.14
+$ git commit -a -m "bumped version to 0.14"
+$ git checkout -b 0.14
+$ git push origin 0.14
+
+$ git checkout master
+# edit scrapy/__init__.py and modify version to 0.15
+$ git commit -a -m "bumped version to 0.15"
+$ git push
+</pre>
+
+## Buildbot
+
+ * Update buildbot configuration to point to the new stable release
+ * Update buildbot to publish the new version to PyPI, and disable the old one
+
+## Read the Docs
+
+ * Enable the new version to be built in readthedocs
+ * Set the new version as default
+
+## Home page
+
+ * Update [download](http://scrapy.org/download/) and [documentation](http://scrapy.org/doc/) pages
+
+## Send announcement
+
+ * announce in:
+   * [Scrapy blog](http://blog.scrapy.org) (Posterous autoposts to Twitter)
+   * [scrapy-users group](http://groups.google.com/group/scrapy-users)
+ * change `#scrapy` IRC channel topic:
+   * `/msg ChanServ topic #scrapy Scrapy 0.XX released! http://scrapy.org/download/`
