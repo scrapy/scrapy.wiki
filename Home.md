@@ -1,13 +1,14 @@
+This wiki replaces the [old Trac wiki](http://dev.scrapy.org) (kept for reference purposes)
+
+See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://doc.scrapy.org), [Scrapy snippets](http://snippets.scrapy.org)
+
 ## Getting started
 
-If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html). The information on this wiki should be considered complementary to the [official documentation](http://doc.scrapy.org/).
+If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html).
 
-## Useful links
+## Guides
 
-* [Scrapy homepage](http://scrapy.org)
-* [Scrapy documentation](http://doc.scrapy.org)
-* [Scrapy snippets](http://snippets.scrapy.org)
-* [Old Trac wiki](http://dev.scrapy.org) (kept for reference purposes)
+* [[How to Install Scrapy 0.14 in a 64 bit Windows 7 Environment]]
 
 ## Release Notes
 
