@@ -7,14 +7,16 @@ This page outlines the procedure used to release a new (major/minor) version of 
 Here is an example, assuming we are releasing 0.14:
 
 <pre>
-# edit scrapy/__init__.py and modify version to 0.14
-$ git commit -a -m "bumped version to 0.14"
+# edit scrapy/__init__.py and modify version to 0.14.0
+$ git commit -a -m "bumped version to 0.14.0"
+$ git tag -a -m "version 0.14.0"
 $ git checkout -b 0.14
 $ git push origin 0.14
 
 $ git checkout master
-# edit scrapy/__init__.py and modify version to 0.15
-$ git commit -a -m "bumped version to 0.15"
+# edit scrapy/__init__.py and modify version to 0.15.0
+$ git commit -a -m "bumped version to 0.15.0"
+$ git tag -a -m "version 0.15.0"
 $ git push
 </pre>
 
@@ -43,3 +45,17 @@ $ git push
    * [scrapy-users group](http://groups.google.com/group/scrapy-users)
  * change `#scrapy` IRC channel topic:
    * `/msg ChanServ topic #scrapy Scrapy 0.XX released! http://scrapy.org/download/`
+
+## Micro/bugfix releases
+
+Assuming we are releasing `0.14.1`:
+
+<pre>
+$ git checkout 0.14
+# edit `scrapy/__init__.py` and modify version to `0.14.1`
+$ git commit -a -m "bumped version to 0.14.1"
+$ git tag -a -m "version 0.14.1"
+$ git log '--format=* [%h](https://github.com/scrapy/scrapy/commit/%h): %s' 0.14.0..` # upload output to new wiki: Scrapy 0.14.1 release notes
+$ git push --tags
+# run scrapy-0.14 buildbot
+</pre>
