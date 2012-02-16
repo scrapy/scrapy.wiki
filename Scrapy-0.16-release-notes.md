@@ -1,6 +1,7 @@
 ## Scrapy changes
 
 * SitemapSpider: added support for sitemap urls ending in .xml and .xml.gz, even if they advertise a wrong content type ([commit](https://github.com/scrapy/scrapy/commit/10ed28b))
+* StackTraceDump extension: also dump trackref live references ([commit](https://github.com/scrapy/scrapy/commit/fe2ce93))
 
 ## Scrapyd changes
 
