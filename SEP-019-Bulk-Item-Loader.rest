@@ -1,3 +1,4 @@
+
 SEP-019: Bulk Item Loader
 *************************
 
@@ -49,14 +50,10 @@ Before
 
 ::
 
-    hxs = HtmlXPathSelector(response)
-    selector = hxs.select('//div[@class="geeks"]/dl')
-    el = GeneralLoader(selector=selector)
-    
-    for entity in hxs.select('//div[@class="geeks"]/dl/dt'):
-        label = entity.select('.//text()')
-        value = entity.select('following-sibling::dd[1]//text()')
-        el.add_value(label.extract(), value.extract())
+    selector = '//div[@class="geeks"]//dl'
+    gl = GeneralLoader(selector=selector)
+    gl.add_xpath('hacker','dt[contains(text(),"hacker")]/following-sibling::dd[1]//text()')
+    gl.add_xpath('nerd'  ,'dt[contains(text(),"nerd"  )]/following-sibling::dd[1]//text()')
 
 After
 -----
