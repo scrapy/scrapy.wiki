@@ -26,4 +26,4 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 ## Scrapy Enhancement Proposals
 
-* [SEP-019: Bulk Item Loader](SEP-019-Bulk-Item-Loader)
+* [[SEP 019 Bulk Item Loader]]
