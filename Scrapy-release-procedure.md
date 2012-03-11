@@ -58,4 +58,5 @@ $ git tag -a -m "version 0.14.1" 0.14.1
 $ git log '--format=* %s ([%h](https://github.com/scrapy/scrapy/commit/%h))' 0.14.0.. # upload output to new wiki: Scrapy 0.14.1 release notes
 $ git push --tags
 # run scrapy-0.14 buildbot
+# run python setup.py bdist_wininst in a windows box
 </pre>
