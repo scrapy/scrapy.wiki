@@ -5,6 +5,7 @@
 * added `cookiejar` Request meta key to support multiple cookie sessions per spider (see documentation)
 * moved and decoupled encoding detection code to `w3lib.encoding`, and ported Scrapy code to use it
 * dropped support for Python 2.5. See http://blog.scrapy.org/scrapy-dropping-support-for-python-25
+* dropped support for Twisted 2.5
 
 ## Scrapyd changes
 
