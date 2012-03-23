@@ -6,6 +6,7 @@
 * moved and decoupled encoding detection code to `w3lib.encoding`, and ported Scrapy code to use it
 * dropped support for Python 2.5. See http://blog.scrapy.org/scrapy-dropping-support-for-python-25
 * dropped support for Twisted 2.5
+* added `REFERER_ENABLED` setting, to control referer middleware
 
 ## Scrapyd changes
 
