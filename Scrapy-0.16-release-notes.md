@@ -7,6 +7,7 @@
 * dropped support for Python 2.5. See http://blog.scrapy.org/scrapy-dropping-support-for-python-25
 * dropped support for Twisted 2.5
 * added `REFERER_ENABLED` setting, to control referer middleware
+* changed default user agent to: ``Scrapy/0.15 (+http://scrapy.org)``
 
 ## Scrapyd changes
 
