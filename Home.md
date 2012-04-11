@@ -12,14 +12,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 ## Release Notes
 
-* [[Scrapy 0.16 release notes]] (still in development)
-* [[Scrapy 0.14.2 release notes]]
-* [[Scrapy 0.14.1 release notes]]
-* [[Scrapy 0.14 release notes]]
-* [[Scrapy 0.12 release notes]]
-* [[Scrapy 0.10 release notes]]
-* [[Scrapy 0.9 release notes]]
-* [[Scrapy 0.8 release notes]]
+See [Release notes](http://doc.scrapy.org/en/latest/news.html) in the official documentation
 
 ## Developer documentation
 
