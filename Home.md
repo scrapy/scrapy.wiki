@@ -12,7 +12,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 ## Release Notes
 
-See [Release notes](http://doc.scrapy.org/en/latest/news.html) in the official documentation
+* see [Release notes](http://doc.scrapy.org/en/latest/news.html) in the official documentation
 
 ## Developer documentation
 
