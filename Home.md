@@ -1,5 +1,3 @@
-This wiki replaces the [old Trac wiki](http://dev.scrapy.org) (kept for reference purposes)
-
 See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://doc.scrapy.org), [Scrapy snippets](http://snippets.scrapy.org)
 
 ## Getting started
