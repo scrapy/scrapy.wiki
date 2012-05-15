@@ -10,7 +10,7 @@ Here is an example, assuming we are releasing 0.15:
 # edit scrapy/__init__.py and modify version to 0.15.0
 # grep for `Scrapy/0.14` (user agent) and change to `Scrapy/0.15`
 $ git commit -a -m "bumped version to 0.15.0"
-$ git tag -a -m "version 0.15.0"
+$ git tag -a -m "version 0.15.0" 0.15.0
 $ git checkout -b 0.15
 $ git push origin 0.15 --tags
 
@@ -18,7 +18,7 @@ $ git checkout master
 # edit scrapy/__init__.py and modify version to 0.16.0
 # grep for `Scrapy/0.15` (user agent) and change to `Scrapy/0.16`
 $ git commit -a -m "bumped version to 0.16.0"
-$ git tag -a -m "version 0.16.0"
+$ git tag -a -m "version 0.16.0" 0.16.0
 $ git push origin master --tags
 </pre>
 
