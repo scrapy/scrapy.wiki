@@ -57,7 +57,7 @@ $ git checkout 0.14
 # edit `scrapy/__init__.py` and modify version to `0.14.5`
 $ git commit -a -m "bumped version to 0.14.5"
 $ git tag -a -m "version 0.14.5" 0.14.5
-$ git push --tags
+$ git push origin 0.14 --tags
 # scrapy-0.14 buildbot is triggered automatically
 # run python setup.py bdist_wininst in a windows box
 
