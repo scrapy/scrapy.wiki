@@ -7,7 +7,7 @@ This page outlines the procedure used to release a new (major/minor) version of 
 Here is an example, assuming we are releasing 0.16:
 
 ```bash
-git checkout -b 0.16 master
+$ git checkout -b 0.16 master
 # edit scrapy/__init__.py and modify version to 0.16.0
 # grep for `Scrapy/0.15` (user agent) and change to `Scrapy/0.16`
 $ git commit -a -m "bumped version to 0.16.0"
