@@ -6,7 +6,17 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 ## Guides
 
+These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
+
 * [[How to Install Scrapy 0.14 in a 64 bit Windows 7 Environment]]
+* [Using Scrapy with different/many proxies](http://mahmoud.abdel-fattah.net/2012/04/16/using-scrapy-with-different-many-proxies/)
+* [Scrape multi-pages content with Scrapy](http://abuhijleh.net/2011/02/13/guide-scrape-multi-pages-content-with-scrapy/)
+* [Calling Scrapy from a Python script](http://www.tryolabs.com/Blog/2011/09/27/calling-scrapy-python-script/)
+* [Django and Scrapy](http://jonathanstreet.com/blog/django-scrapy/)
+* [Scraping Google Scholar with Scrapy and MongoDB](http://pyinsci.blogspot.com/2011/10/scrapy-google-scholar-and-mongodb.html)
+* [Recursively scraping a blog with Scrapy](http://milinda.pathirage.org/2012/03/13/recursively_scraping_blog_with_scrapy/)
+* Scraping civic data with Scrapy: [part 1](http://blog.syslogd.net/2011/11/24/civic-hacking-with-python-part-1/), [part 2](http://blog.syslogd.net/2011/11/24/civic-hacking-with-python-part-2/)
+* [Gathering data with the Scrapy framework](http://www.pixelmender.com/2010/10/12/scraping-data-using-scrapy-framework/)
 
 ## Release Notes
 
