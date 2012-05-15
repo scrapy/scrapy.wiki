@@ -4,20 +4,22 @@ This page outlines the procedure used to release a new (major/minor) version of 
 
 ## Version and git branch
 
-Here is an example, assuming we are releasing 0.14:
+Here is an example, assuming we are releasing 0.15:
 
 <pre>
-# edit scrapy/__init__.py and modify version to 0.14.0
-$ git commit -a -m "bumped version to 0.14.0"
-$ git tag -a -m "version 0.14.0"
-$ git checkout -b 0.14
-$ git push origin 0.14
-
-$ git checkout master
 # edit scrapy/__init__.py and modify version to 0.15.0
+# grep for `Scrapy/0.14` (user agent) and change to `Scrapy/0.15`
 $ git commit -a -m "bumped version to 0.15.0"
 $ git tag -a -m "version 0.15.0"
-$ git push
+$ git checkout -b 0.15
+$ git push origin 0.15 --tags
+
+$ git checkout master
+# edit scrapy/__init__.py and modify version to 0.16.0
+# grep for `Scrapy/0.15` (user agent) and change to `Scrapy/0.16`
+$ git commit -a -m "bumped version to 0.16.0"
+$ git tag -a -m "version 0.16.0"
+$ git push origin master --tags
 </pre>
 
 ## Buildbot
@@ -48,18 +50,21 @@ $ git push
 
 ## Micro/bugfix releases
 
-Assuming we are releasing `0.14.1`:
+Assuming we are releasing `0.14.5`:
 
 <pre>
 $ git checkout 0.14
-# edit `scrapy/__init__.py` and modify version to `0.14.1`
-$ git commit -a -m "bumped version to 0.14.1"
-$ git tag -a -m "version 0.14.1" 0.14.1
+# edit `scrapy/__init__.py` and modify version to `0.14.5`
+$ git commit -a -m "bumped version to 0.14.5"
+$ git tag -a -m "version 0.14.5" 0.14.5
 $ git push --tags
 # scrapy-0.14 buildbot is triggered automatically
 # run python setup.py bdist_wininst in a windows box
 
 # checkout master and add the commit list to docs/news.rst
 $ git checkout master
-$ git log '--format=- %s (:commit:`%h`)' 0.14.0..0.14.1
+$ git log '--format=- %s (:commit:`%h`)' 0.14.4..0.14.5 # update docs/news.rst
+$ git add docs/news.rst
+$ git commit -m 'update news file with 0.14.5 release notes'
+$ git push origin master
 </pre>
