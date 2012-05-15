@@ -17,6 +17,8 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Recursively scraping a blog with Scrapy](http://milinda.pathirage.org/2012/03/13/recursively_scraping_blog_with_scrapy/)
 * Scraping civic data with Scrapy: [part 1](http://blog.syslogd.net/2011/11/24/civic-hacking-with-python-part-1/), [part 2](http://blog.syslogd.net/2011/11/24/civic-hacking-with-python-part-2/)
 * [Gathering data with the Scrapy framework](http://www.pixelmender.com/2010/10/12/scraping-data-using-scrapy-framework/)
+* [Setup Macports Python and Scrapy successfully](http://owenmundy.com/blog/2010/09/setup-macports-python-and-scrapy-successfully/)
+* [Crawl a website with Scrapy](http://isbullsh.it/2012/04/Web-crawling-with-scrapy/)
 
 ## Release Notes
 
