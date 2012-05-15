@@ -4,15 +4,15 @@ This page outlines the procedure used to release a new (major/minor) version of 
 
 ## Version and git branch
 
-Here is an example, assuming we are releasing 0.15:
+Here is an example, assuming we are releasing 0.16:
 
 ```bash
-# edit scrapy/__init__.py and modify version to 0.15.0
-# grep for `Scrapy/0.14` (user agent) and change to `Scrapy/0.15`
-$ git commit -a -m "bumped version to 0.15.0"
-$ git tag -a -m "version 0.15.0" 0.15.0
-$ git checkout -b 0.15
-$ git push origin 0.15 --tags
+# edit scrapy/__init__.py and modify version to 0.17.0
+# grep for `Scrapy/0.15` (user agent) and change to `Scrapy/0.17`
+$ git commit -a -m "bumped version to 0.17.0"
+$ git tag -a -m "version 0.15.0" 0.17.0
+$ git checkout -b 0.17
+$ git push origin 0.17 --tags
 
 $ git checkout master
 # edit scrapy/__init__.py and modify version to 0.16.0
