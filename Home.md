@@ -19,6 +19,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Gathering data with the Scrapy framework](http://www.pixelmender.com/2010/10/12/scraping-data-using-scrapy-framework/)
 * [Setup Macports Python and Scrapy successfully](http://owenmundy.com/blog/2010/09/setup-macports-python-and-scrapy-successfully/)
 * [Crawl a website with Scrapy](http://isbullsh.it/2012/04/Web-crawling-with-scrapy/)
+* [How to use Scrapy with TOR](https://groups.google.com/forum/#!msg/scrapy-users/WqMLnKbA43I/B3N1ysvoy-4J) (scrapy-users message)
 
 ## Release Notes
 
