@@ -20,6 +20,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Setup Macports Python and Scrapy successfully](http://owenmundy.com/blog/2010/09/setup-macports-python-and-scrapy-successfully/)
 * [Crawl a website with Scrapy](http://isbullsh.it/2012/04/Web-crawling-with-scrapy/)
 * [How to use Scrapy with TOR](https://groups.google.com/forum/#!msg/scrapy-users/WqMLnKbA43I/B3N1ysvoy-4J) (scrapy-users message)
+* [Scrapy and Django](http://www.sammyliu.com/2012/06/22/tutorial-scrapy-and-django)
 
 ## Release Notes
 
