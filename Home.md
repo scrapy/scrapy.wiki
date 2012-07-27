@@ -14,6 +14,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Calling Scrapy from a Python script](http://www.tryolabs.com/Blog/2011/09/27/calling-scrapy-python-script/)
 * [Scrapy and Django](http://jonathanstreet.com/blog/django-scrapy/) (1)
 * [Scrapy and Django](http://www.sammyliu.com/2012/06/22/tutorial-scrapy-and-django) (2)
+* [Scrapy and Django](http://blog.just2us.com/2012/07/setting-up-django-with-scrapy/) (3)
 * [Scraping Google Scholar with Scrapy and MongoDB](http://pyinsci.blogspot.com/2011/10/scrapy-google-scholar-and-mongodb.html)
 * [Recursively scraping a blog with Scrapy](http://milinda.pathirage.org/2012/03/13/recursively_scraping_blog_with_scrapy/)
 * Scraping civic data with Scrapy: [part 1](http://blog.syslogd.net/2011/11/24/civic-hacking-with-python-part-1/), [part 2](http://blog.syslogd.net/2011/11/24/civic-hacking-with-python-part-2/)
