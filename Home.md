@@ -24,6 +24,10 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [How to use Scrapy with TOR](https://groups.google.com/forum/#!msg/scrapy-users/WqMLnKbA43I/B3N1ysvoy-4J) (scrapy-users message)
 * [Article (german): How to create XPATH expressions visually in your browser and scrape content from wikipedia](http://www.suchkultur.de/blog/suchmaschinen/crawler/web-scraping-mit-dem-scrapy-framework/)
 
+## Project using Scrapy
+
+* [Django Dynamic Scraper](https://github.com/holgerd77/django-dynamic-scraper) - a web application (written in django) for runnning and controlling Scrapy spiders
+
 ## Release Notes
 
 * see [Release notes](http://doc.scrapy.org/en/latest/news.html) in the official documentation
