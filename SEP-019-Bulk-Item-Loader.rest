@@ -1,4 +1,3 @@
-
 SEP-019: Bulk Item Loader
 *************************
 
@@ -61,7 +60,7 @@ After
 ::
 
     bil = BulkItemLoader(response=response)
-    bil.parse_dl('//div[@class="geeks"]')
+    bil.parse_dl('//div[@class="geeks"]/dl')
 
 Code Proposal
 =============
