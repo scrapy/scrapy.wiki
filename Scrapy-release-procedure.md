@@ -34,7 +34,7 @@ $ git push origin master --tags
 
  * Update [download](http://scrapy.org/download/)
  * Update [documentation](http://scrapy.org/doc/)
-  * Update [documentation](http://scrapy.org/timeline/)
+ * Update [documentation](http://scrapy.org/timeline/)
 
 ## Send announcement
 
