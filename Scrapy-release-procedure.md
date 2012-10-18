@@ -7,18 +7,16 @@ This page outlines the procedure used to release a new (major/minor) version of 
 Here is an example, assuming we are releasing 0.16:
 
 ```bash
-$ git checkout -b 0.16 master
+$ git checkout -b 0.18 master
 # edit scrapy/__init__.py and modify version to 0.16.0
-# grep for `Scrapy/0.15` (user agent) and change to `Scrapy/0.16`
-$ git commit -a -m "bumped version to 0.16.0"
-$ git tag -a -m "version 0.16.0" 0.16.0
-$ git push origin 0.16 --tags
+$ git commit -a -m "bumped version to 0.18.0"
+$ git tag -a -m "version 0.18.0" 0.18.0
+$ git push origin 0.18 --tags
 
 $ git checkout master
-# edit scrapy/__init__.py and modify version to 0.17.0
-# grep for `Scrapy/0.15` (user agent) and change to `Scrapy/0.17`
-$ git commit -a -m "bumped version to 0.17.0"
-$ git tag -a -m "version 0.17.0" 0.17.0
+# edit scrapy/__init__.py and modify version to 0.19.0
+$ git commit -a -m "bumped version to 0.18.0"
+$ git tag -a -m "version 0.18.0" 0.18.0
 $ git push origin master --tags
 ```
 
@@ -32,13 +30,11 @@ $ git push origin master --tags
  * Enable the new version to be built in readthedocs
  * Set the new version as default
 
-## Snippets
-
- * Add versions to snippets.scrapy.org (`cab/models.py`)
-
 ## Home page
 
- * Update [download](http://scrapy.org/download/) and [documentation](http://scrapy.org/doc/) pages
+ * Update [download](http://scrapy.org/download/)
+ * Update [documentation](http://scrapy.org/doc/)
+  * Update [documentation](http://scrapy.org/timeline/)
 
 ## Send announcement
 
@@ -50,21 +46,20 @@ $ git push origin master --tags
 
 ## Micro/bugfix releases
 
-Assuming we are releasing `0.14.5`:
+Assuming we are releasing `0.16.1`:
 
 ```bash
-$ git checkout 0.14
-# edit `scrapy/__init__.py` and modify version to `0.14.5`
-$ git commit -a -m "bumped version to 0.14.5"
-$ git tag -a -m "version 0.14.5" 0.14.5
-$ git push origin 0.14 --tags
-# scrapy-0.14 buildbot is triggered automatically
-# run python setup.py bdist_wininst in a windows box
+$ git checkout 0.16
+# edit `scrapy/__init__.py` and modify version to `0.16.1`
+$ git commit -a -m "bumped version to 0.16.1"
+$ git tag -a -m "version 0.16.1" 0.16.1
+$ git push origin 0.16 --tags
+# scrapy-0.16 buildbot is triggered automatically
 
 # checkout master and add the commit list to docs/news.rst
 $ git checkout master
-$ git log '--format=- %s (:commit:`%h`)' 0.14.4..0.14.5 # update docs/news.rst
+$ git log '--format=- %s (:commit:`%h`)' 0.16.0..0.16.1 # update docs/news.rst
 $ git add docs/news.rst
-$ git commit -m 'update news file with 0.14.5 release notes'
+$ git commit -m 'update news file with 0.16.1 release notes'
 $ git push origin master
 ```
