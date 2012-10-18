@@ -32,9 +32,9 @@ $ git push origin master --tags
 
 ## Home page
 
- * Update [download](http://scrapy.org/download/)
- * Update [documentation](http://scrapy.org/doc/)
- * Update [documentation](http://scrapy.org/timeline/)
+ * Update [download](http://scrapy.org/download/) page
+ * Update [documentation](http://scrapy.org/doc/) page 
+ * Update [timeline](http://scrapy.org/timeline/) page
 
 ## Send announcement
 
