@@ -8,6 +8,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
 
+* [Scraping Craiglist with Scrapy](http://www.mherman.org/scraping-web-pages-with-scrapy/) (includes video) - Nov 5, 2012
 * [[How to Install Scrapy 0.14 in a 64 bit Windows 7 Environment]]
 * [Using Scrapy with different/many proxies](http://mahmoud.abdel-fattah.net/2012/04/16/using-scrapy-with-different-many-proxies/)
 * [Scrape multi-pages content with Scrapy](http://abuhijleh.net/2011/02/13/guide-scrape-multi-pages-content-with-scrapy/)
@@ -24,7 +25,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [How to use Scrapy with TOR](https://groups.google.com/forum/#!msg/scrapy-users/WqMLnKbA43I/B3N1ysvoy-4J) (scrapy-users message)
 * [Article (german): How to create XPATH expressions visually in your browser and scrape content from wikipedia](http://www.suchkultur.de/blog/suchmaschinen/crawler/web-scraping-mit-dem-scrapy-framework/)
 
-## Project using Scrapy
+## Projects using Scrapy
 
 * [Django Dynamic Scraper](https://github.com/holgerd77/django-dynamic-scraper) - a web application (written in django) for runnning and controlling Scrapy spiders
 
