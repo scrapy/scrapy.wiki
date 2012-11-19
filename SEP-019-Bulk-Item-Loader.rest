@@ -44,15 +44,20 @@ and the following ``<dd>`` would contain the Field *value*.
 How it works
 ============
 
+Without a bulk loader a programmer needs to specifically hardcode all the entries
+that are needed.  With the bulk loader on the other hand, just a seed point is
+required.
+
 Before
 ------
 
 ::
 
-    selector = '//div[@class="geeks"]//dl'
-    gl = GeneralLoader(selector=selector)
-    gl.add_xpath('hacker','dt[contains(text(),"hacker")]/following-sibling::dd[1]//text()')
-    gl.add_xpath('nerd'  ,'dt[contains(text(),"nerd"  )]/following-sibling::dd[1]//text()')
+    xpath = '//div[@class="geeks"]/dl/dt[contains(text(),"%s")]/following-sibling::dd[1]//text()'
+    gl = XPathItemLoader(response=response, item=dict())
+    gl.default_output_processor = Compose(TakeFirst(), lambda v: v.strip())
+    gl.add_xpath('hacker', xpath % 'hacker')
+    gl.add_xpath('nerd', xpath % 'nerd')
 
 After
 -----
@@ -60,7 +65,7 @@ After
 ::
 
     bil = BulkItemLoader(response=response)
-    bil.parse_dl('//div[@class="geeks"]/dl')
+    bil.parse_dl('//div[@class="geeks"]')
 
 Code Proposal
 =============
@@ -71,7 +76,7 @@ Code Proposal
         ignore = ()
 
         def parse_dl(self, xpath=''):
-            for entity in self.selector.select(unicode(xpath)+u'//dl/dt'):
+            for entity in self.selector.select(unicode(xpath) + u'//dl/dt'):
                 label = ' '.join(entity.select('.//text()').extract())
                 label = label.encode('ascii', 'xmlcharrefreplace') if label else ''
                 label = label.strip('&#160;') if '&#160;' in label else label
