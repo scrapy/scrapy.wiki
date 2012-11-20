@@ -1,4 +1,3 @@
-
 SEP-019: Bulk Item Loader
 *************************
 
@@ -90,6 +89,8 @@ This is a working code sample that covers just the basics.
 
             :param entity: Found markup
             :type entity: HtmlXPathSelector
+            :return: The label
+            :rtype: str
             """
             label = ' '.join(entity.select('.//text()').extract())
             label = label.encode('ascii', 'xmlcharrefreplace') if label else ''
