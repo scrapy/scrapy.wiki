@@ -1,4 +1,4 @@
-See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://doc.scrapy.org), [Scrapy snippets](http://snippets.scrapy.org)
+See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://doc.scrapy.org), [Scrapy snippets on Snipplr](http://snipplr.com/users/scrapy/tags/scrapy/)
 
 ## Getting started
 
@@ -25,9 +25,30 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [How to use Scrapy with TOR](https://groups.google.com/forum/#!msg/scrapy-users/WqMLnKbA43I/B3N1ysvoy-4J) (scrapy-users message)
 * [Article (german): How to create XPATH expressions visually in your browser and scrape content from wikipedia](http://www.suchkultur.de/blog/suchmaschinen/crawler/web-scraping-mit-dem-scrapy-framework/)
 
+## Slides
+
+English slides:
+* [Web Crawling & Metadata Extraction in Python](https://speakerdeck.com/amontalenti/web-crawling-and-metadata-extraction-in-python)
+* [Crawling the web for fun and profit](http://www.slideshare.net/federicof/crawling-the-web-for-fun-and-profit)
+* [Scrapy for dummies](http://www.slideshare.net/previa/scrapyfordummies-15277988)
+* [Web scraping 1 2-3 with python + scrapy (Summer BarCampHK 2012 version)](http://www.slideshare.net/sammyfung/web-scraping-1-23-with-python-scrapy-summer-barcamphk-2012-version)
+* [Collecting web information with open source tools](http://www.slideshare.net/sammyfung/collecting-web-information-with-open-source-tools)
+* [When big data meet python @ COSCUP 2012](http://www.slideshare.net/jimmy_lai/when-big-data-meet-python)
+
+Spanish slides:
+* [Scrapy workshop](http://www.slideshare.net/dbertinat1/scrapy)
+* [Scrapy - an agile framework for web spider development](https://docs.google.com/presentation/d/1oNCZPxXQTmWFbtaMGRwrnNd20MIB5ecRwNrRISJjRk4/edit)
+
+Chinese slides:
+* [Scrapy+WebKit+MySQL+Redis integration](http://www.slideshare.net/zenyuhao/ss-7188268)
+
 ## Projects using Scrapy
 
 * [Django Dynamic Scraper](https://github.com/holgerd77/django-dynamic-scraper) - a web application (written in django) for runnning and controlling Scrapy spiders
+
+## Companies using Scrapy
+
+See http://scrapy.org/companies/
 
 ## Release Notes
 
