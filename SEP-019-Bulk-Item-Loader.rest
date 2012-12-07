@@ -1,3 +1,4 @@
+
 SEP-019: Bulk Item Loader
 *************************
 
@@ -75,39 +76,70 @@ This is a working code sample that covers just the basics.
 ::
 
     from scrapy.contrib.loader import XPathItemLoader
-    from scrapy.contrib.loader.processor import MapCompose
+    from scrapy.contrib.loader.processor import Identity, MapCompose
+    from scrapy.utils.misc import arg_to_iter
 
     class BulkItemLoader(XPathItemLoader):
         """ Item loader based on specified pattern recognition
         """
         default_item_class = dict
-        base_xpath = '//body'
         ignore = ()
 
-        def _get_label(self, entity):
+        label_encode = ('ascii', 'xmlcharrefreplace')
+        label_glue = ' '
+        label_map = {}
+        label_processors = ()
+        label_replace = {}
+        label_remove = ('&#160;',)
+        label_strip = ('*', ':')
+        label_suffix = ''
+
+        def _get_label(self, entity, xpath='.//text()'):
             """ Pull the text label out of selected markup
+
+            Examples and order of label transforms::
+
+                label_glue = ' '                    # <xpath join string>
+                label_encode = ('ascii', 'ignore')  # ascii encode, ignore errors
+                label_strip = ('*', ':')            # '*key*: ' becomes 'key*'
+                label_remove = ['&#160;']           # remove non-breaking spaces
+                label_map = {'sleutel': 'key'}      # 'sleutel' becomes 'key'
+                label_replace = {' ': '_'}          # replace spaces w/ underscore
+                label_processors = [str.lower]      # change to lowercase
+                label_suffix = '_rating'            # add '_rating' to the end
 
             :param entity: Found markup
             :type entity: HtmlXPathSelector
-            :return: The label
-            :rtype: str
-            """
-            label = ' '.join(entity.select('.//text()').extract())
-            label = label.encode('ascii', 'xmlcharrefreplace') if label else ''
-            label = label.strip('&#160;') if '&#160;' in label else label
-            label = label.strip(':') if ':' in label else label
-            label = label.strip()
-            return label
-
-        def _get_entities(self, xpath):
-            """ Retrieve the list of selectors for a given sub-pattern
-
-            :param xpath: The xpath to select
+            :param xpath: The xpath to sub-select
             :type xpath: String
-            :return: The list of selectors
-            :rtype: list
+            :return: The label
+            :rtype: str (based on label_encode, default is ascii)
             """
-            return self.selector.select(self.base_xpath + xpath)
+            label = u'*high\xA0&#160;%smight\xc3\xA0*: ' % self.label_glue  # debug
+            # label = self.label_glue.join(entity.select(xpath).extract())
+            label = label.encode(*self.label_encode) if label else ''
+            label = label.strip()
+
+            for s in arg_to_iter(self.label_strip):
+                label = label.strip(s).strip()
+
+            for x in self.label_remove:
+                label = label.replace(x, '')
+
+            if label in self.label_map:
+                label = self.label_map[label]
+
+            if self.label_replace:
+                for fr, to in self.label_replace.iteritems():
+                    label = label.replace(fr, to)
+
+            for p in arg_to_iter(self.label_processors):
+                label = p(label)
+
+            if self.label_suffix and not label.endswith(self.label_suffix):
+                label = label + self.label_suffix
+
+            return label
 
         def parse_dl(self, xpath=u'//dl'):
             """ Look for the specified definition list pattern and store all found
@@ -123,6 +155,27 @@ This is a working code sample that covers just the basics.
                     if value:
                         self.add_value(label, value.extract(),
                             MapCompose(lambda v: v.strip()))
+
+        def parse_kvp(self, key_xpath, value_xpath, inproc=Identity(), outproc=None):
+            """
+            Parse key/value pairs and add them to this loader
+
+            The key xpath is selected from the loader itself while the value xpath
+            is selected from the key selector.
+
+            :param key_xpath: The xpath for selecting the key
+            :type key_xpath: String
+            :param value_xpath: The xpath for selecting the value
+            :type value_xpath: String
+            """
+            for info in self.selector.select(key_xpath):
+                label = self._get_label(info)
+                if label and label not in self.ignore:
+                    value = info.select(value_xpath)
+                    if value:
+                        self.add_value(label, value.extract(), inproc)
+                        if outproc:
+                            setattr(self, label + '_out', outproc)
 
 Example Spider
 ==============
