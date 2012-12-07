@@ -1,4 +1,3 @@
-
 SEP-019: Bulk Item Loader
 *************************
 
@@ -89,8 +88,8 @@ This is a working code sample that covers just the basics.
         label_glue = ' '
         label_map = {}
         label_processors = ()
-        label_replace = {}
         label_remove = ('&#160;',)
+        label_replace = {}
         label_strip = ('*', ':')
         label_suffix = ''
 
@@ -115,8 +114,7 @@ This is a working code sample that covers just the basics.
             :return: The label
             :rtype: str (based on label_encode, default is ascii)
             """
-            label = u'*high\xA0&#160;%smight\xc3\xA0*: ' % self.label_glue  # debug
-            # label = self.label_glue.join(entity.select(xpath).extract())
+            label = self.label_glue.join(entity.select(xpath).extract())
             label = label.encode(*self.label_encode) if label else ''
             label = label.strip()
 
