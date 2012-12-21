@@ -103,8 +103,8 @@ This is a working code sample that covers just the basics.
                 label_strip = ('*', ':')            # '*key*: ' becomes 'key*'
                 label_remove = ['&#160;']           # remove non-breaking spaces
                 label_map = {'sleutel': 'key'}      # 'sleutel' becomes 'key'
-                label_replace = {' ': '_'}          # replace spaces w/ underscore
-                label_processors = [str.lower]      # change to lowercase
+                label_replace = {' ': '_'}          # change spaces to underscores
+                label_processors = [str.lower]      # change label to lowercase
                 label_suffix = '_rating'            # add '_rating' to the end
 
             :param entity: Found markup
@@ -114,6 +114,7 @@ This is a working code sample that covers just the basics.
             :return: The label
             :rtype: str (based on label_encode, default is ascii)
             """
+            # label = u'*high\xA0&#160;%smight\xc3\xA0*: ' % self.label_glue  # debug
             label = self.label_glue.join(entity.select(xpath).extract())
             label = label.encode(*self.label_encode) if label else ''
             label = label.strip()
@@ -140,13 +141,14 @@ This is a working code sample that covers just the basics.
             return label
 
         def parse_dl(self, xpath=u'//dl'):
-            """ Look for the specified definition list pattern and store all found
+            """
+            Look for the specified definition list pattern and store all found
             values for the enclosed terms and descriptions.
 
             :param xpath: The xpath to select
             :type xpath: String
             """
-            for term in self._get_entities(xpath + '/dt'):
+            for term in self.selector.select(xpath + '/dt'):
                 label = self._get_label(term)
                 if label and label not in self.ignore:
                     value = term.select('following-sibling::dd[1]//text()')
@@ -154,9 +156,9 @@ This is a working code sample that covers just the basics.
                         self.add_value(label, value.extract(),
                             MapCompose(lambda v: v.strip()))
 
-        def parse_kvp(self, key_xpath, value_xpath, inproc=Identity(), outproc=None):
+        def parse_kvp(self, key_xpath, value_xpath, label_xpath='.//text()', inproc=Identity(), outproc=None):
             """
-            Parse key/value pairs and add them to this loader
+            Parse key/value pairs and add them to this loader.
 
             The key xpath is selected from the loader itself while the value xpath
             is selected from the key selector.
@@ -167,7 +169,7 @@ This is a working code sample that covers just the basics.
             :type value_xpath: String
             """
             for info in self.selector.select(key_xpath):
-                label = self._get_label(info)
+                label = self._get_label(info, label_xpath)
                 if label and label not in self.ignore:
                     value = info.select(value_xpath)
                     if value:
