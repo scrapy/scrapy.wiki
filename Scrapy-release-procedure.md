@@ -47,26 +47,26 @@ $ git push origin master --tags
 
 ## Micro/bugfix releases
 
-Assuming we are releasing `0.16.4`:
+Assuming we are releasing `0.16.5`:
 
 ```bash
 $ git checkout 0.16
 
-# Edit `scrapy/__init__.py` and modify version to `0.16.4`
-$ git commit -a -m "bumped version to 0.16.4"
+# Edit `scrapy/__init__.py` and modify version to `0.16.5`
+$ git commit -a -m "bumped version to 0.16.5"
 
 # Add version, release date and changes to `docs/news.rst`
-$ git log '--format=- %s (:commit:`%h`)' 0.16.3..0.16 # update docs/news.rst
+$ git log '--format=- %s (:commit:`%h`)' 0.16.4..0.16 # update docs/news.rst
 $ git add docs/news.rst
-$ git commit -m 'Add 0.16.4 release notes'
+$ git commit -m 'Add 0.16.5 release notes'
 
 # Tag 0.16.4 and push
-$ git tag -a -m "version 0.16.4" 0.16.4
+$ git tag -a -m "version 0.16.5" 0.16.5
 $ git push origin 0.16 --tags
 # It triggers scrapy-0.16 builder and publish pypi sources and debian packages automatically
 
 # Checkout master and cherry pick `docs/news.rst` changes.
 $ git checkout master
-$ git cherry-pick 0.16
+$ git cherry-pick 0.16  # resolve any conflicts on docs/news.rst
 $ git push origin master
 ```
