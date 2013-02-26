@@ -4,10 +4,12 @@ See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://
 
 If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html).
 
-## Guides
+
+## Guides & videos
 
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
 
+* [Installing Scrapy on Windows (video tutorial)](http://python.gofreetheme.com/python-4-installing-scrapy-on-windows/)
 * [Scraping Craigslist with Scrapy](http://mherman.org/blog/2012/11/05/scraping-web-pages-with-scrapy/) (includes video) - Nov 5, 2012
 * [Recursively scraping Craigslist](http://mherman.org/blog/2012/11/08/recursively-scraping-web-pages-with-scrapy/) (includes video) - Nov 8, 2012
 * [[How to Install Scrapy 0.14 in a 64 bit Windows 7 Environment]]
