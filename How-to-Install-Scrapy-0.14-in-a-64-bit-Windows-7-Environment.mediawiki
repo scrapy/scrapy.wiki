@@ -1,3 +1,7 @@
+=The information below will no longer be updated.  Please visit the original page at http://steamforge.net/wiki/index.php/How_to_Install_Scrapy_in_64-bit_Windows_7=
+
+
+
 === Notes ===
 *Scrapy must be installed with Python 2.5, 2.6, or 2.7 (NOT 3.x)
 *Python 2.7 (and 3.2) do not load the correct 32-bit compatible Windows Registry Keys
