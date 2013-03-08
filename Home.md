@@ -63,4 +63,4 @@ See http://scrapy.org/companies/
 
 ## Scrapy Enhancement Proposals
 
-* [[SEP 019 Bulk Item Loader]]
+* Moved to [scrapy/sep](https://github.com/scrapy/scrapy/tree/master/sep).
