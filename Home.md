@@ -60,6 +60,7 @@ See http://scrapy.org/companies/
 ## Developer documentation
 
 * [[Scrapy Release Procedure]]
+* [[Best Practices]]
 
 ## Scrapy Enhancement Proposals
 
