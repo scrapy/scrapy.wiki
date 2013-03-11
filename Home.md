@@ -63,4 +63,4 @@ See http://scrapy.org/companies/
 
 ## Scrapy Enhancement Proposals
 
-* Moved to [scrapy/sep](https://github.com/scrapy/scrapy/tree/master/sep).
+* SEPs are available in [scrapy/sep](https://github.com/scrapy/scrapy/tree/master/sep).
