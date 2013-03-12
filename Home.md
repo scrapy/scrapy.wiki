@@ -32,6 +32,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 ## Slides
 
 English slides:
+* [Scrapy - a flexible crawler to power your search](https://docs.google.com/presentation/d/1fzCPcr2_3P509XuLDC3WunsX-sxo4vF9Lm68bNfuy30/) - give by Shane Evans in Feb 2013 Cambridge Search Meetup
 * [Web Crawling & Metadata Extraction in Python](https://speakerdeck.com/amontalenti/web-crawling-and-metadata-extraction-in-python)
 * [Crawling the web for fun and profit](http://www.slideshare.net/federicof/crawling-the-web-for-fun-and-profit)
 * [Scrapy for dummies](http://www.slideshare.net/previa/scrapyfordummies-15277988)
