@@ -9,6 +9,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
 
+* [How to automatically search and download torrents with Python and Scrapy](http://fuzz-box.blogspot.com/2013/03/how-to-automatically-search-download-torrent-python-scrapy.html)
 * [Installing Scrapy on Windows (video tutorial)](http://python.gofreetheme.com/python-4-installing-scrapy-on-windows/)
 * [Scraping Craigslist with Scrapy](http://mherman.org/blog/2012/11/05/scraping-web-pages-with-scrapy/) (includes video) - Nov 5, 2012
 * [Recursively scraping Craigslist](http://mherman.org/blog/2012/11/08/recursively-scraping-web-pages-with-scrapy/) (includes video) - Nov 8, 2012
