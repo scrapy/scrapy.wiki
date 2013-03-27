@@ -4,18 +4,13 @@ See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://
 
 If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html).
 
-
-## Guides & videos
+## Articles & blog posts
 
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
 
-* [Scrapy: it GETs the web](http://pyvideo.org/video/1685/scrapy-it-gets-the-web) - PyCon US 2013 talk
 * [Running Scrapy on Amazon EC2](http://pabloseminario.com/2013/03/26/running-scrapy-on-amazon-ec2/)
 * [How to automatically search and download torrents with Python and Scrapy](http://fuzz-box.blogspot.com/2013/03/how-to-automatically-search-download-torrent-python-scrapy.html)
-* [Installing Scrapy on Windows (video tutorial)](http://python.gofreetheme.com/python-4-installing-scrapy-on-windows/)
 * [Scraping Craigslist with Scrapy](http://mherman.org/blog/2012/11/05/scraping-web-pages-with-scrapy/) (includes video) - Nov 5, 2012
-* [Recursively scraping Craigslist](http://mherman.org/blog/2012/11/08/recursively-scraping-web-pages-with-scrapy/) (includes video) - Nov 8, 2012
-* [Scrapy / Python playlist on Youtube channel](http://www.youtube.com/playlist?list=PL51BA5190961CFEE3)
 * [[How to Install Scrapy 0.14 in a 64 bit Windows 7 Environment]]
 * [Using Scrapy with different/many proxies](http://mahmoud.abdel-fattah.net/2012/04/16/using-scrapy-with-different-many-proxies/)
 * [Scrape multi-pages content with Scrapy](http://abuhijleh.net/2011/02/13/guide-scrape-multi-pages-content-with-scrapy/)
@@ -31,6 +26,13 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Crawl a website with Scrapy](http://isbullsh.it/2012/04/Web-crawling-with-scrapy/)
 * [How to use Scrapy with TOR](https://groups.google.com/forum/#!msg/scrapy-users/WqMLnKbA43I/B3N1ysvoy-4J) (scrapy-users message)
 * [Article (german): How to create XPATH expressions visually in your browser and scrape content from wikipedia](http://www.suchkultur.de/blog/suchmaschinen/crawler/web-scraping-mit-dem-scrapy-framework/)
+
+## Videos
+
+* [Scrapy: it GETs the web](http://pyvideo.org/video/1685/scrapy-it-gets-the-web) - PyCon US 2013 talk
+* [Installing Scrapy on Windows (video tutorial)](http://python.gofreetheme.com/python-4-installing-scrapy-on-windows/)
+* [Recursively scraping Craigslist](http://mherman.org/blog/2012/11/08/recursively-scraping-web-pages-with-scrapy/) (includes video) - Nov 8, 2012
+* [Scrapy / Python playlist on Youtube channel](http://www.youtube.com/playlist?list=PL51BA5190961CFEE3)
 
 ## Slides
 
