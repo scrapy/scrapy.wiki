@@ -26,6 +26,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Crawl a website with Scrapy](http://isbullsh.it/2012/04/Web-crawling-with-scrapy/)
 * [How to use Scrapy with TOR](https://groups.google.com/forum/#!msg/scrapy-users/WqMLnKbA43I/B3N1ysvoy-4J) (scrapy-users message)
 * [Article (german): How to create XPATH expressions visually in your browser and scrape content from wikipedia](http://www.suchkultur.de/blog/suchmaschinen/crawler/web-scraping-mit-dem-scrapy-framework/)
+* [Convert relative paths to absolute paths](http://stackoverflow.com/questions/6499603/python-scrapy-convert-relative-paths-to-absolute-paths)
 
 ## Videos
 
