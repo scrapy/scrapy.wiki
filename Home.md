@@ -57,9 +57,11 @@ Spanish slides:
 Chinese slides:
 * [Scrapy+WebKit+MySQL+Redis integration](http://www.slideshare.net/zenyuhao/ss-7188268)
 
-## Projects using Scrapy
+## Projects, tools and libraries using Scrapy
 
 * [Django Dynamic Scraper](https://github.com/holgerd77/django-dynamic-scraper) - a web application (written in django) for runnning and controlling Scrapy spiders
+* [Slybot](https://github.com/scrapy/slybot) - A supervised learning crawler based on [Scrapely](https://github.com/scrapy/scrapely)
+* [Scrapy-related libraries on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=scrapy&submit=search)
 
 ## Companies using Scrapy
 
