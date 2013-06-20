@@ -8,6 +8,9 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
 
+* [Scraping iTunes Charts Using Scrapy](http://davidwalsh.name/python-scrape)
+* [SearchHub: Indexing web sites in Solr with Scrapy](http://searchhub.org/2013/06/13/indexing-web-sites-in-solr-with-python/)
+* [Using Parsley extraction language with Scrapy](https://github.com/redapple/parslepy/wiki/Use-parslepy-with-scrapy)
 * [Running Scrapy on Amazon EC2](http://pabloseminario.com/2013/03/26/running-scrapy-on-amazon-ec2/)
 * [How to automatically search and download torrents with Python and Scrapy](http://fuzz-box.blogspot.com/2013/03/how-to-automatically-search-download-torrent-python-scrapy.html)
 * [Scraping Craigslist with Scrapy](http://mherman.org/blog/2012/11/05/scraping-web-pages-with-scrapy/) (includes video) - Nov 5, 2012
