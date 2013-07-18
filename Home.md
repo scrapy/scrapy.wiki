@@ -50,6 +50,7 @@ English slides:
 * [Web scraping 1 2-3 with python + scrapy (Summer BarCampHK 2012 version)](http://www.slideshare.net/sammyfung/web-scraping-1-23-with-python-scrapy-summer-barcamphk-2012-version)
 * [Collecting web information with open source tools](http://www.slideshare.net/sammyfung/collecting-web-information-with-open-source-tools)
 * [When big data meet python @ COSCUP 2012](http://www.slideshare.net/jimmy_lai/when-big-data-meet-python)
+* [How to scrape any website's content using Scrapy](http://scribd.com/doc/153755386/How-to-Scrap-Any-Website-s-content-using-Scrapy)
 
 Spanish slides:
 * [Scrapy workshop](http://www.slideshare.net/dbertinat1/scrapy)
