@@ -7,17 +7,17 @@ This page outlines the procedure used to release a new (major/minor) version of 
 Here is an example, assuming we are releasing 0.18:
 
 ```bash
-$ git checkout -b 0.18 master
-# edit scrapy/VERSION and modify version to 0.18.0
-# edit docs/news.rst and set release date for 0.18
-$ git commit -a -m "bumped version to 0.18.0"
-$ git tag -a -m "version 0.18.0" 0.18.0
-$ git push origin 0.18 --tags
+$ git checkout -b 0.20 master
+# edit scrapy/VERSION and modify version to 0.20.0
+# edit docs/news.rst and set release date for 0.20
+$ git commit -a -m "bumped version to 0.20.0"
+$ git tag -a -m "version 0.18.0" 0.20.0
+$ git push origin 0.20 --tags
 
 $ git checkout master
-# edit scrapy/VERSION and modify version to 0.19.0
-$ git commit -a -m "bumped version to 0.18.0"
-$ git tag -a -m "version 0.18.0" 0.18.0
+# edit scrapy/VERSION and modify version to 0.21.0
+$ git commit -a -m "bumped version to 0.21.0"
+$ git tag -a -m "version 0.18.0" 0.21.0
 $ git push origin master --tags
 ```
 
