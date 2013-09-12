@@ -8,6 +8,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
 
+* [Building a web crawler with Scrapy](http://blog.siliconstraits.vn/building-web-crawler-scrapy/)
 * [How to do basic web scraping using Scrapy on a Windows Azure virtual machine](http://sertacozercan.com/2013/08/how-to-do-basic-web-scraping-using-scrapy-on-windows-azure/)
 * [Scraping iTunes Charts Using Scrapy](http://davidwalsh.name/python-scrape)
 * [SearchHub: Indexing web sites in Solr with Scrapy](http://searchhub.org/2013/06/13/indexing-web-sites-in-solr-with-python/)
