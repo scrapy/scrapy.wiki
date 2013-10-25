@@ -62,6 +62,9 @@ Spanish slides:
 Chinese slides:
 * [Scrapy+WebKit+MySQL+Redis integration](http://www.slideshare.net/zenyuhao/ss-7188268)
 
+Portuguese Slides:
+* [Scrapy in five minutes](http://slid.es/legiao/scrapy-portuguese)
+
 ## Projects, tools and libraries using Scrapy
 
 * [Django Dynamic Scraper](https://github.com/holgerd77/django-dynamic-scraper) - a web application (written in django) for runnning and controlling Scrapy spiders
