@@ -1,4 +1,3 @@
-
 ### Describe your organization
 
 ### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
@@ -17,13 +16,19 @@ No
 
 ### What Open Source Initiative approved license(s) does your project use?
 
+BSD 3-Clause License: https://raw.github.com/scrapy/scrapy/master/LICENSE
+
 ### What is the URL for your Ideas list?
 
 https://github.com/scrapy/scrapy/wiki/GSoC-2014
 
 ### What is the main development mailing list for your organization?
 
+http://groups.google.com/group/scrapy-developers
+
 ### What is the main IRC channel for your organization?
+
+`#scrapy`
 
 ### Who will be your backup organization administrator?
 
