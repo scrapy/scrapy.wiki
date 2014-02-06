@@ -1,3 +1,15 @@
+## Organization administrators for GSoC
+
+* Paul Tremberth
+* Pablo Hoffman
+* Shane Evans
+
+## Signing of Mentoring Organization Participation Agreement
+
+http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/org_admin_agreement
+
+## Google questions from FAQ
+
 ### Describe your organization
 
 ### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
