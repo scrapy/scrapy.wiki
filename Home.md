@@ -4,6 +4,11 @@ See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://
 
 If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html).
 
+## Google Summer of Code 2014
+
+* [[GSoC 2014]]
+* [[GSoC 2014 Organization Application]]
+
 ## Articles & blog posts
 
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
