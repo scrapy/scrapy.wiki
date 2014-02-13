@@ -143,15 +143,15 @@ API from a Scrapy spider
 ------------------------
 
 =====================  ==========
-Brief explanation      ---
-Expected results       ---
-Required skills        ---
-Skill level            ---
+Brief explanation      Write an HTTP API that wraps any Scrapy spider, it should accept Requests, execute them in Scrapy, and return data extracted by the spider.
+Expected results       Working server, Twisted API, docs and tests.
+Required skills        Python, Twisted, Scrapy
+Skill level            Intermediate
 Mentor                 Shane Evans
 =====================  ==========
 
-Would take the same arguments as a Scrapy `Request` (url, callback,...)
-and would return items and requests
+Scrapy supports crawling in batch mode very well, i.e. a long running process starting from seed requests, extracting and following links and exporting data. Sometimes users would like to reuse the same code to extract interactively. This project provides an API to support this usage and allows scrapy extraction code to be reused from other applications.
+
 
 Better IPython integration
 --------------------------
