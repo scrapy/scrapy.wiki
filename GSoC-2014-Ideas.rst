@@ -125,10 +125,10 @@ Python 3 support
 ----------------
 
 ====================  ===========
-Brief explanation     ---
-Expected results      ---
-Required skills       ---
-Skill level           ---
+Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibility
+Expected results      Scrapy testing suite should pass many tests and basic spider should work under Python 3.3
+Required skills       Python,Testing,Communication skills
+Skill level           Low
 Mentor                Mikhail Korobov
 ====================  ===========
 
