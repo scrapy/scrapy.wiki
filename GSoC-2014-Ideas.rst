@@ -18,6 +18,7 @@ Mentors
 * Mikhail Korobov (@kmike)
 * Nicolas Ramirez (@nramirezuy)
 * Rolando Espinoza (@darkrho)
+* Paul Tremberth (@redapple)
 
 Want to get involved?
 =====================
