@@ -225,7 +225,7 @@ Multi-platform Scrapy GUI for running spiders
 
 
 ====================  =========================
-Brief explanation     Develop a multi-platform GUI interface for running Scrapy projects.
+Brief explanation     Develop a multi-platform GUI interface for running Scrapy spiders.
 Expected results      A GUI interface that runs on Windows, Linux and Mac OSX. 
 Required skills       Multi-platform Python GUI development.
 Skill level           Intermediate.
