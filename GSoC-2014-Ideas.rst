@@ -290,19 +290,3 @@ Required skills       Python
 Skill level           Low
 Mentor                Daniel Graña
 ====================  ======================
-
-Other ideas
-===========
-
-Around `Scrapely`_, a library for extracting structured data from HTML pages. Given some example web pages and the data to be extracted, scrapely constructs a parser for all similar pages.
-
-Replacing html regexp+python parsing with a c-based parser. For example, gumbo parser (would need to research). The goal would be both performance and parsing quality.
-  proposed by Shane Evans
-
-Better table support in scrapely, so we don't need to annotate as much, or table-specific annotations.
-  proposed by Mikhail Korobov
-
-Support extracting fields in arbitrary order (interesting, bit of research, testing, etc.), or just where we have tables (or similar) and the field name is in one column with the value in another (easier version of the problem)
-  proposed by Shane Evans
-
-.. _Scrapely: https://github.com/scrapy/scrapely
