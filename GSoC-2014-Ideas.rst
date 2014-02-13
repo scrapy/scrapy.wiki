@@ -107,17 +107,19 @@ Better generator support
 ------------------------
 
 ====================  ===========
-Brief explanation     ---
+Brief explanation     improve Scrapy API using generators
 Expected results      ---
-Required skills       --- 
+Required skills       Python, general understanding of async code, API design
 Skill level           ---
-Mentor                Mikhail Korobov
+Mentor                Mikhail Korobov, Rolando Espinoza
 ====================  ===========
 
-Mikhail:
-> Integrating something like Rolando's https://github.com/darkrho/scrapy-inline-requests, 
-> writing more tests to ensure generators are not exhausted needlessly, 
-> and maybe adding a generator-based alternative to spider_idle signal.
+There are areas where Scrapy usability and efficiency can be improved by using generators:
+
+* Integrate something like Rolando's https://github.com/darkrho/scrapy-inline-requests;
+* ensure generators are not exhausted needlessly in various places;
+* provide an easier alternative to spider_idle signal, something in line with https://github.com/scrapy/scrapy/issues/456
+* ...
 
 Python 3 support
 ----------------
