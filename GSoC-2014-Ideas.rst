@@ -157,10 +157,10 @@ Better IPython integration
 --------------------------
 
 ====================  ===========
-Brief explanation     ---
+Brief explanation     Create a better UI for developing Scrapy spiders using IPython
 Expected results      ---
-Required skills       --- 
-Skill level           ---
+Required skills       Python, JavaScript, HTML, Interface Design, Security
+Skill level           Intermediate
 Mentor                Mikhail Korobov, Shane Evans
 ====================  ===========
 
