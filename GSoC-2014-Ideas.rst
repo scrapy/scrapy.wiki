@@ -210,7 +210,7 @@ Scrapy has a lot of useful functionality not available in frameworks for other p
 
 This task will involve writing a Scrapy spider that forks a process and communicates with it using a protocol that needs to be defined and documented. It should also allow for crashed processes to be restarted without stopping the crawl.
 
-Stretch goals::
+Stretch goals:
 
 * Library support in python and another language. This should make writing spiders similar to how it is currently done in Scrapy
 * Recycle spiders periodically (e.g. to control memory usage)
