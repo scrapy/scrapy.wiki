@@ -251,7 +251,7 @@ New HTTP1.1 download handler
 
 ====================  ======================
 Brief explanation     Replace current HTTP1.1 downloader handler with a in-house solution easily customizable to crawling needs.
-Expected results      It must degrade nicely to `parse invalid responses`_, filtering out the `offending headers`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_
+Expected results      It must degrade nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_
 Required skills       Python, Twisted and HTTP protocol
 Skill level           Medium
 Mentor                Daniel Graña
@@ -259,6 +259,7 @@ Mentor                Daniel Graña
 
 .. _parse invalid responses: https://github.com/scrapy/scrapy/issues/345
 .. _offending headers: https://github.com/scrapy/scrapy/issues/210
+.. _cookies: https://github.com/scrapy/scrapy/issues/355
 .. _size limit: https://github.com/scrapy/scrapy/issues/336
 .. _throttle bandwidth: https://github.com/scrapy/scrapy/issues/157
 .. _response streaming: https://github.com/scrapy/scrapy/issues/440
