@@ -173,7 +173,7 @@ Profiling Scrapy
 ====================  ===========
 Brief explanation     ---
 Expected results      ---
-Required skills       --- 
+Required skills       Python, Profiling, Algorithms and Data Structures 
 Skill level           ---
 Mentor                Mikhail Korobov, Daniel Graña
 ====================  ===========
