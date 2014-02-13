@@ -12,13 +12,13 @@ Scrapy has a healthy and active community of developers. All development happens
 Mentors
 =======
 
-* Daniel Graña (`@dangra <https://github.com/dangra>`_)
-* Shane Evans (`@shane42 <https://github.com/shane42>`_)
-* Pablo Hoffman (`@pablohoffman <https://github.com/pablohoffman>`_)
-* Mikhail Korobov (`@kmike <https://github.com/kmike>`_)
-* Nicolas Ramirez (`@nramirezuy <https://github.com/nramirezuy>`_)
-* Rolando Espinoza (`@darkrho <https://github.com/darkrho>`_)
-* Paul Tremberth (`@redapple <https://github.com/redapple>`_)
+* Daniel Graña (@dangra)
+* Shane Evans (@shane42)
+* Pablo Hoffman (@pablohoffman)
+* Mikhail Korobov (@kmike)
+* Nicolas Ramirez (@nramirezuy)
+* Rolando Espinoza (@darkrho)
+* Paul Tremberth (@redapple)
 
 Want to get involved?
 =====================
