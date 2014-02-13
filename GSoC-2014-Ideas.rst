@@ -227,11 +227,13 @@ Multi-platform Scrapy GUI for running spiders
 
 ====================  =========================
 Brief explanation     Develop a multi-platform GUI interface for running Scrapy projects.
-Expected results      A GUI interface that runs on Windows, Linux and Mac OSX. This interface is a companion to Scrapyd and must use (and possibly extend) the Scrapyd API. Basic features: schedule spider jobs (start, stop, pause), view/search items, view/filter/search logs, export items/logs.
+Expected results      A GUI interface that runs on Windows, Linux and Mac OSX. 
 Required skills       Multi-platform Python GUI development.
 Skill level           Intermediate.
 Mentor                Rolando Espinoza
 ====================  =========================
+
+This interface is a companion to Scrapyd and must use (and possibly extend) the Scrapyd API. Basic features: schedule spider jobs (start, stop, pause), view/search items, view/filter/search logs, export items/logs.
 
 Integration tests
 -----------------
