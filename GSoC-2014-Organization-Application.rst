@@ -1,20 +1,11 @@
 GSoC 2014: Organization Application
 ===================================
 
-Organization administrators for GSoC
-------------------------------------
+Organization administrators:
 
 * Paul Tremberth
 * Pablo Hoffman
 * Shane Evans
-
-Signing of Mentoring Organization Participation Agreement
----------------------------------------------------------
-
-http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/org_admin_agreement
-
-Google questions from FAQ
--------------------------
 
 Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
   Scrapinghub was built from the ground around open source (specifically, the Scrapy open source framework). We would like to contribute back to the Scrapy and open source community, and we hope to see Scrapy getting a lot of useful enhancements after this.
