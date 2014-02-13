@@ -32,7 +32,7 @@ What Open Source Initiative approved license(s) does your project use?
   BSD 3-Clause License: https://raw.github.com/scrapy/scrapy/master/LICENSE
 
 What is the URL for your Ideas list?
-  https://github.com/scrapy/scrapy/wiki/GSoC-2014
+  https://github.com/scrapy/scrapy/wiki/GSoC-2014-Ideas
 
 What is the main development mailing list for your organization?
   http://groups.google.com/group/scrapy-users and http://groups.google.com/group/scrapy-developers
