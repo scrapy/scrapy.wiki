@@ -218,8 +218,7 @@ Mentor                Shane Evans
 ====================  ===========
 
 Illarion:
-> that helps to build spiders with complex logic visually,
-> like defining steps to get list of all items and steps to perform for each item just by selecting and clicking parts of the webpage.
+  That helps to build spiders with complex logic visually, like defining steps to get list of all items and steps to perform for each item just by selecting and clicking parts of the webpage.
 
 Multi-platform Scrapy GUI for running spiders
 ---------------------------------------------
