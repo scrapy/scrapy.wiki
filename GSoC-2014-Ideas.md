@@ -1,5 +1,33 @@
 Scrapy is hoping to participate in Google Summer of Code in 2014.  This page captures some ideas for student projects and provides information on how to get involved.
 
+## Table of contents
+<!-- this table of contents is generated manually as there is no automatic way to do it (as far I have google it) -->
+
+* [What is Scrapy?](#wiki-what-is-scrapy)
+* [Want to get involved?](#wiki-want-to-get-involved)
+* [Ideas for GSoC 2014](#wiki-ideas-for-gsoc-2014)
+  * [Ideas around Scrapy](#wiki-ideas-around-scrapy)
+    * [Better extension architecture and extensions repository](#wiki-better-extension-architecture-and-extensions-repository)
+    * [Per-spider settings (SEP-19)](#wiki-per-spider-settings-sep-19)
+    * [Better generator support](#wiki-better-generator-support)
+    * [Python 3 support](#wiki-python-3-support)
+    * [API from a Scrapy spider](#wiki-api-from-a-scrapy-spider)
+    * [Better IPython integration](#wiki-better-ipython-integration)
+    * [Profiling Scrapy](#wiki-profiling-scrapy)
+    * [Improve JS integration](#wiki-improve-js-integration)
+    * [Support for spiders other languages](#wiki-support-for-spiders-other-languages)
+    * [Firefox Addon to build spiders](#wiki-firefox-addon-to-build-spiders)
+    * [Multi-platform Scrapy GUI for running spiders](#wiki-multi-platform-scrapy-gui-for-running-spiders)
+    * [Integration tests](#wiki-integration-tests)
+    * [New HTTP1.1 download handler](#wiki-new-http11-download-handler)
+    * [Refactor signal dispatcher](#wiki-refactor-signal-dispatcher)
+  * [Around Scrapely](#wiki-around-scrapely)
+    * [Replacing html regexp+python parsing with a c-based parser](#wiki-replacing-html-regexppython-parsing-with-a-c-based-parser)
+    * [Better table support in scrapely](#wiki-better-table-support-in-scrapely)
+    * [Support extracting fields in arbitrary order](#wiki-support-extracting-fields-in-arbitrary-order)
+* [Mentors](#wiki-mentors)
+
+
 # What is Scrapy?
 
 Scrapy is a fast high-level screen scraping and web crawling framework, used to crawl websites and extract structured data from their pages. It can be used for a wide range of purposes, from data mining to monitoring and automated testing.
@@ -226,27 +254,15 @@ Illarion:
 
 ### Multi-platform Scrapy GUI for running spiders
 
-**Brief explanation**: ---
+**Brief explanation**: Develop a multi-platform GUI interface for running Scrapy projects.
 
-**Expected results**: ---
+**Expected results**: A GUI interface that runs on Windows, Linux and Mac OSX. This interface is a companion to Scrapyd and must use (and possibly extend) the Scrapyd API. Basic features: schedule spider jobs (start, stop, pause), view/search items, view/filter/search logs, export items/logs.
 
-**Required skills**: --- 
+**Required skills**: Multi-platform Python GUI development.
 
-**Skill level**: ---
+**Skill level**: Intermediate.
 
-**Mentor**: Rolando Espinoza
-
-Rolando:
-> would boost the choose of Scrapy for small projects by freelancers.
-
-The features could be:
- 
-* Can be started from scrapy command (i.e. scrapy startgui). Although it doesn't load the project code on gui loading, this allows to edit the spiders and don't need to restart the gui.
-* Can manage jobs (start, stop, pause).
-* Can help to set settings (like Dash, not modifying the actual settings.py).
-* Can support obvios options (exporting to csv/jl, feed exporting to S3, stats email, etc).
-* Can view/filter/search logs.
-* Can view/search items.
+**Mentor**: (Rolando Espinoza)
 
 ### Integration tests
 
