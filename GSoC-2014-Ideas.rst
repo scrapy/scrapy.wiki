@@ -195,19 +195,28 @@ Mentor                Mikhail Korobov, Daniel Graña
 Shane:
   maybe better scrapy-side support for splash or better scrapyjs integration
 
-Support for spiders other languages
------------------------------------
+Support for spiders in other languages
+--------------------------------------
 
 ====================  ===========
-Brief explanation     ---
-Expected results      ---
-Required skills       --- 
-Skill level           ---
+Brief explanation     A project that allows users to define a Scrapy spider by creating a stand alone script or executable
+Expected results      It's possible to write a spider in a language other than python
+Required skills       Python, one other programming language and basic OS concepts such as processes, signals, etc.
+Skill level           Intermediate Python, basic Scrapy.
 Mentor                Shane Evans
 ====================  ===========
 
-Shane:
-  maybe something like hadoop streaming where we have a spider that forks a process and manages communication with it. 
+Scrapy has a lot of useful functionality not available in frameworks for other programming languages. The goal of this project is to allow developers to write spiders simply and easily in any programming language, while permitting Scrapy to manage concurrency, scheduling, item exporting, caching, etc. This project takes inspiration from `hadoop streaming`_, a utility allowing hadoop mapreduce jobs to be written in any language.
+
+This task will involve writing a Scrapy spider that forks a process and communicates with it using a protocol that needs to be defined and documented. It should also allow for crashed processes to be restarted without stopping the crawl.
+
+Stretch goals::
+
+* Library support in python and another language. This should make writing spiders similar to how it is currently done in Scrapy
+* Recycle spiders periodically (e.g. to control memory usage)
+* Use multiple cores by forking multiple processes and load balancing between them.
+
+.. _hadoop streaming: http://hadoop.apache.org/docs/stable1/streaming.html
 
 Firefox Addon to build spiders
 ------------------------------
