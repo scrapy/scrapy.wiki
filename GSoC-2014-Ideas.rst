@@ -51,6 +51,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Pablo Hoffman
+====================  =================================
 
 Scrapy provides a lot of good hooks but makes it a bit complex
 to enable extensions and to list which extensions are enabled,
@@ -78,6 +79,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Pablo Hoffman or Nicolas Ramirez
+====================  =================================
 
 This is a proposal to add support for overriding settings per-spiders in a consistent way.
 
@@ -109,6 +111,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Mikhail Korobov
+====================  ===========
 
 Mikhail:
 > Integrating something like Rolando's https://github.com/darkrho/scrapy-inline-requests, 
@@ -124,6 +127,7 @@ Expected results      ---
 Required skills       ---
 Skill level           ---
 Mentor                Mikhail Korobov
+====================  ===========
 
 Mikhail:
   Python 3 porting project is quite hard because Twisted doesn't even install on Mac with Python 3
@@ -141,6 +145,7 @@ Expected results       ---
 Required skills        ---
 Skill level            ---
 Mentor                 Shane Evans
+=====================  ==========
 
 Would take the same arguments as a Scrapy `Request` (url, callback,...)
 and would return items and requests
@@ -154,6 +159,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Mikhail Korobov, Shane Evans
+====================  ===========
 
 Mikhail:
   develop IPython + Scrapy layer. It is possible to dislpay the HTML page inline in console, provide some interactive widgets and run Python code against the results (an old hacky demo of Scrapy+IPython is in attachements). IPython guys are going to release 2.0 version soon, and it should provide a standard protocol for such things.
@@ -167,6 +173,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Mikhail Korobov, Daniel Graña
+====================  ===========
 
 Profile scrapy, benchmark it, find hot spots and fix them. Memory usage can be optimized as well. Maybe setup the benchmarking infrastructure.
 yup. Lots of room for perf improvement, in CPU and particularly memory. Better benchmarks would be great.
@@ -180,6 +187,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Mikhail Korobov, Daniel Graña
+====================  ===========
 
 Shane:
   maybe better scrapy-side support for splash or better scrapyjs integration
@@ -193,6 +201,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Shane Evans
+====================  ===========
 
 Shane:
   maybe something like hadoop streaming where we have a spider that forks a process and manages communication with it. 
@@ -206,6 +215,7 @@ Expected results      ---
 Required skills       --- 
 Skill level           ---
 Mentor                Shane Evans
+====================  ===========
 
 Illarion:
 > that helps to build spiders with complex logic visually,
@@ -221,6 +231,7 @@ Expected results      A GUI interface that runs on Windows, Linux and Mac OSX. T
 Required skills       Multi-platform Python GUI development.
 Skill level           Intermediate.
 Mentor                Rolando Espinoza
+====================  =========================
 
 Integration tests
 -----------------
@@ -231,6 +242,7 @@ Expected results      Be able to tests from vertical to horizontal crawling agai
 Required skills       Python, Networking and Virtualization
 Skill level           Medium
 Mentor                Daniel Graña
+====================  ======================
 
 New HTTP1.1 download handler
 ----------------------------
@@ -241,6 +253,7 @@ Expected results      It must [degrade nicely to parse invalid responses](https:
 Required skills       Python, Twisted and HTTP protocol
 Skill level           Medium
 Mentor                Daniel Graña
+====================  ======================
 
 Current HTTP1.1 download handler depends on code shipped with Twisted that is not easily extensible by us, we ship twisted code under `scrapy.xlib.tx` to support running Scrapy in older twisted versions for distributions that doesn't ship uptodate Twisted packages. But this is an ongoing cat-mouse game, the http download handler is an essential component of a crawling framework and having no control over its release cycle leaves us with code that is hard to support.
 
@@ -255,6 +268,7 @@ Expected results      Remove pydispatcher from libraries bundled with Scrapy and
 Required skills       Python
 Skill level           Low
 Mentor                Daniel Graña
+====================  ======================
 
 Other ideas
 ===========
@@ -270,4 +284,4 @@ Better table support in scrapely, so we don't need to annotate as much, or table
 Support extracting fields in arbitrary order (interesting, bit of research, testing, etc.), or just where we have tables (or similar) and the field name is in one column with the value in another (easier version of the problem)
   proposed by Shane Evans
 
-.. Scrapely:: https://github.com/scrapy/scrapely
+.. _Scrapely: https://github.com/scrapy/scrapely
