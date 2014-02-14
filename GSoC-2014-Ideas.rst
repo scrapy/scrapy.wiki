@@ -148,18 +148,6 @@ Skill level           Advanced
 Mentor(s)             Mikhail Korobov, Daniel Graña, Shane Evans
 ====================  ===========
 
-Improve javascript integration
-------------------------------
-
-====================  ===========
-Brief explanation     Improve Javascript integration by using `Splash`_ to render and execute Javascript.
-Expected results      A Scrapy middleware to integrate with `Splash`_
-Required skills       Scrapy
-Mentor(s)             Mikhail Korobov, Daniel Graña
-====================  ===========
-
-.. _Splash: https://github.com/scrapinghub/splash
-
 Support for spiders in other languages
 --------------------------------------
 
