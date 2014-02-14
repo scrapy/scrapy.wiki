@@ -58,7 +58,7 @@ Python 3 support
 Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibility. The main challenge with this task is that Twisted (a library that Scrapy is built upon) does not yet support Python 3, and Twisted is quite large. However, Scrapy only uses a (very small) subset of Twisted. Students working on this should be prepared to port (or drop) certain parts of Twisted that do not yet support Python 3.
 Expected results      Scrapy testing suite should pass most tests and basic spider should work under Python 3.3, at least on Linux (ideally also on Mac/Windows).
 Required skills       Python 2 & 3, some Testing and Twisted background
-Difficulty level      Advanced
+Difficulty level      Intermediate
 Mentor(s)             Mikhail Korobov
 ====================  ===========
 
@@ -127,7 +127,7 @@ Modern Scrapyd Web UI
 Brief explanation     Scrapyd is an application to deploy and run Scrapy spiders, with a HTTP API and web UI. The web UI is very poor, just static HTMLs with no styling at all. The goal of this task is to make the UI prettier and more powerful.
 Expected results      A web UI that is pleasant and efficient to use. It should allow browsing scraped items and logs.
 Required skills       Python, Javascript, HTML/CSS
-Difficulty level      Intermediate
+Difficulty level      Easy
 Mentor(s)             Pablo Hoffman
 ====================  =========================
 
@@ -142,14 +142,14 @@ Difficulty level      Intermediate
 Mentor(s)             Daniel Graña
 ====================  ======================
 
-New HTTP1.1 download handler
-----------------------------
+New HTTP/1.1 download handler
+-----------------------------
 
 ====================  ======================
 Brief explanation     Replace current HTTP1.1 downloader handler with a in-house solution easily customizable to crawling needs. Current HTTP1.1 download handler depends on code shipped with Twisted that is not easily extensible by us, we ship twisted code under `scrapy.xlib.tx` to support running Scrapy in older twisted versions for distributions that doesn't ship uptodate Twisted packages. But this is an ongoing cat-mouse game, the http download handler is an essential component of a crawling framework and having no control over its release cycle leaves us with code that is hard to support. The idea of this task is to depart from current Twisted code looking for a design that can cover current and future needs taking in count the goal is to deal with websites that doesn't follow standards to the letter.   
 Expected results      A HTML parser that degrades nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_
 Required skills       Python, Twisted and HTTP protocol
-Difficulty level      Intermediate
+Difficulty level      Advanced
 Mentor(s)             Daniel Graña
 ====================  ======================
 
