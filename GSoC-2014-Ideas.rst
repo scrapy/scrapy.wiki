@@ -14,14 +14,14 @@ Scrapy is a very popular web crawling and scraping framework for Python (top 10t
 Information for Students
 ------------------------
 
-If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-developers`_ mailing list and post any questions, comments, etc. there.
+If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-users`_ mailing list and post your questions or ideas there.
 
 You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers.
 You can `join using the web browser <http://webchat.freenode.net/?channels=scrapy>`_ or any IRC client.
 
 All Scrapy development happens at `GitHub Scrapy repo`_.
 
-.. _scrapy-developers: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
+.. _scrapy-users: https://groups.google.com/d/forum/scrapy-users
 .. _GitHub Scrapy repo: https://github.com/scrapy/scrapy
 
 Ideas
