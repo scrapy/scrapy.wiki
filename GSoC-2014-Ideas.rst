@@ -42,7 +42,7 @@ Scrapy Core API cleanup & per-spider settings
 ---------------------------------------------
 
 ====================  =================================
-Brief explanation     Finish core API cleanup and native support for per-spider settings
+Brief explanation     Finish core API cleanup and native support for per-spider settings. This task will involve some refactoring, keeping backwards compatibility for the most popular features. It will require either knowledge of Scrapy internals or some time to get acquainted with them. It should still fit into a 3-month project either way, for a student with the right skill set and motivation.
 Expected results      Core API implemented, documented and tested, as documented in `SEP-019`_
 Required skills       Python, API design
 Difficulty level      Advanced
@@ -51,33 +51,27 @@ Mentor(s)             Pablo Hoffman, Nicolas Ramirez
 
 .. _SEP-019: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
 
-This task will involve some refactoring, keeping backwards compatibility for the most popular features.
-
 Python 3 support
 ----------------
 
 ====================  ===========
-Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibility
+Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibility. The main challenge with this task is that Twisted (a library that Scrapy is built upon) does not yet support Python 3, and Twisted is quite large. However, Scrapy only uses a (very small) subset of Twisted. Students working on this should be prepared to port (or drop) certain parts of Twisted that do not yet support Python 3.
 Expected results      Scrapy testing suite should pass most tests and basic spider should work under Python 3.3, at least on Linux (ideally also on Mac/Windows).
 Required skills       Python 2 & 3, some Testing and Twisted background
 Difficulty level      Advanced
 Mentor(s)             Mikhail Korobov
 ====================  ===========
 
-The main challenge with this task is that Twisted (a library that Scrapy is built upon) does not yet support Python 3, and Twisted is quite large. However, Scrapy only uses a (very small) subset of its functionality. Students working on this task should be prepared to port (or drop) certain parts of Twisted that do not yet support Python 3.
-
 HTTP API for Scrapy spiders
 ---------------------------
 
 =====================  ==========
-Brief explanation      Write an HTTP API that wraps any Scrapy spider, it should accept Requests, execute them in Scrapy, and return data extracted by the spider.
+Brief explanation      Write an HTTP API that wraps any Scrapy spider, it should accept Requests, execute them in Scrapy, and return data extracted by the spider. Scrapy supports crawling in batch mode very well, i.e. a long running process starting from seed requests, extracting and following links and exporting data. Sometimes users would like to reuse the same code to extract interactively. This project provides an API to support this usage and allows scrapy extraction code to be reused from other applications.
 Expected results       Working server, Twisted API, docs and tests.
 Required skills        Python, Twisted (desired), Scrapy basics
 Difficulty level       Intermediate
 Mentor(s)              Shane Evans
 =====================  ==========
-
-Scrapy supports crawling in batch mode very well, i.e. a long running process starting from seed requests, extracting and following links and exporting data. Sometimes users would like to reuse the same code to extract interactively. This project provides an API to support this usage and allows scrapy extraction code to be reused from other applications.
 
 IPython IDE for Scrapy
 ----------------------
@@ -151,7 +145,7 @@ New HTTP1.1 download handler
 ----------------------------
 
 ====================  ======================
-Brief explanation     Replace current HTTP1.1 downloader handler with a in-house solution easily customizable to crawling needs.
+Brief explanation     Replace current HTTP1.1 downloader handler with a in-house solution easily customizable to crawling needs. Current HTTP1.1 download handler depends on code shipped with Twisted that is not easily extensible by us, we ship twisted code under `scrapy.xlib.tx` to support running Scrapy in older twisted versions for distributions that doesn't ship uptodate Twisted packages. But this is an ongoing cat-mouse game, the http download handler is an essential component of a crawling framework and having no control over its release cycle leaves us with code that is hard to support. The idea of this task is to depart from current Twisted code looking for a design that can cover current and future needs taking in count the goal is to deal with websites that doesn't follow standards to the letter.   
 Expected results      A HTML parser that degrades nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_
 Required skills       Python, Twisted and HTTP protocol
 Mentor(s)             Daniel Graña
@@ -164,21 +158,16 @@ Mentor(s)             Daniel Graña
 .. _throttle bandwidth: https://github.com/scrapy/scrapy/issues/157
 .. _response streaming: https://github.com/scrapy/scrapy/issues/440
 
-Current HTTP1.1 download handler depends on code shipped with Twisted that is not easily extensible by us, we ship twisted code under `scrapy.xlib.tx` to support running Scrapy in older twisted versions for distributions that doesn't ship uptodate Twisted packages. But this is an ongoing cat-mouse game, the http download handler is an essential component of a crawling framework and having no control over its release cycle leaves us with code that is hard to support.
-
-The idea of this task is to depart from current Twisted code looking for a design that can cover current and future needs taking in count the goal is to deal with websites that doesn't follow standards to the letter.   
 
 New Scrapy signal dispatching
 -----------------------------
 
 ====================  ======================
-Brief explanation     Profile and look for alternatives to the backend of our signal dispatcher based on `pydispatcher`_ lib.
+Brief explanation     Profile and look for alternatives to the backend of our signal dispatcher based on `pydispatcher`_ lib. Django moved out of pydispatcher many years ago which simplified the API and improved its performance. We are looking to do the same with Scrapy. A major challenge of this task is to make the transition as seamless as possible, providing good documentation and guidelines, along with as much backwards compatibility as possible.
 Expected results      The new signal dispatching implemented, documented and tested, with backwards compatibility support.
 Required skills       Python
 Difficulty level      Intermediate
-Mentor(s)             Daniel Graña
+Mentor(s)             Daniel Graña, Pablo Hoffman
 ====================  ======================
-
-Django moved out of pydispatcher by simplifying the api and improving its signal dispatching performance long time ago. `Scrapy issue #8 <https://github.com/scrapy/scrapy/issues/8>`_
 
 .. _pydispatcher: http://pydispatcher.sourceforge.net/
