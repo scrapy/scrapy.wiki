@@ -38,59 +38,59 @@ Please submit your own idea following this template, keeping in mind `these guid
 Brief explanation
 Expected results
 Required skills
+Difficulty level      Easy, Intermediate or Advanced
 Mentor(s)
 ====================  =================================
 
-Add-ons (SEP-021)
------------------
+Simplified Scrapy framework add-ons
+-----------------------------------
 
 ====================  =================================
-Brief explanation     Simplified architecture for extensions
-Expected results      The add-ons functionality implemented as described in `SEP-021`_
+Brief explanation     A unified and simplified way to hook up functionality without dealing with middlewares, pipelines or individual components
+Expected results      The add-ons functionality implemented as described in `SEP-021`_.
 Required skills       Python, general understanding of Scrapy extensions desirable but not required
+Difficulty level      Easy
 Mentor(s)             Pablo Hoffman
 ====================  =================================
 
 .. _SEP-021: https://github.com/scrapy/scrapy/blob/master/sep/sep-021.rst
 
-Core API cleanup & per-spider settings (SEP-19)
------------------------------------------------
+Scrapy Core API cleanup & per-spider settings
+---------------------------------------------
 
 ====================  =================================
 Brief explanation     Finish core API cleanup and native support for per-spider settings
 Expected results      Core API implemented, documented and tested, as documented in `SEP-019`_
-Required skills       Python
+Required skills       Python, API design
+Difficulty level      Advanced
 Mentor(s)             Pablo Hoffman, Nicolas Ramirez
 ====================  =================================
 
 .. _SEP-019: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
 
+This task will involve some refactoring, keeping backwards compatibility for the most popular features.
 
 Python 3 support
 ----------------
 
 ====================  ===========
 Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibility
-Expected results      Scrapy testing suite should pass many tests and basic spider should work under Python 3.3
+Expected results      Scrapy testing suite should pass most tests and basic spider should work under Python 3.3, at least on Linux (ideally also on Mac/Windows).
 Required skills       Python 2 & 3, Testing, Communication skills
+Difficulty level      Advanced
 Mentor(s)             Mikhail Korobov
 ====================  ===========
 
-Mikhail:
-  Python 3 porting project is quite hard because Twisted doesn't even install on Mac with Python 3
-  This project would require contributing not only Scrapy, but to Twisted as well.
- 
-Shane: 
-  One good thing about this project is that it's easy to make progress and you can keep going.. I think it's OK if it doesn't go as far as windows or mac support.
+The main challenge with this task is that Twisted (a library that Scrapy is built upon) does not yet support Python 3, and Twisted is quite large. However, Scrapy only uses a (very small) subset of its functoinality. Students working on this task should be prepared to port (or drop) certain parts of Twisted that do not yet support Python 3.
 
-API from a Scrapy spider
-------------------------
+HTTP API for Scrapy spiders
+---------------------------
 
 =====================  ==========
 Brief explanation      Write an HTTP API that wraps any Scrapy spider, it should accept Requests, execute them in Scrapy, and return data extracted by the spider.
 Expected results       Working server, Twisted API, docs and tests.
 Required skills        Python, Twisted, Scrapy
-Skill level            Intermediate
+Difficulty level       Intermediate
 Mentor(s)              Shane Evans
 =====================  ==========
 
@@ -103,6 +103,7 @@ Better IPython integration
 Brief explanation     Create a better UI for developing Scrapy spiders using IPython
 Expected results      IPython extension for visual development of Scrapy spiders
 Required skills       Python, JavaScript, HTML, Interface Design, Security
+Difficulty level      Intermediate
 Mentor(s)             Mikhail Korobov, Shane Evans
 ====================  ===========
 
@@ -118,7 +119,7 @@ Profiling Scrapy
 Brief explanation     Develop more comprehensive benchmarks. Profile and address CPU bottlenecks found. Address both known memory inefficiencies (which will be provided) and new ones uncovered.
 Expected results      Reusable benchmarks, measureable performance improvements.
 Required skills       Python, Profiling, Algorithms and Data Structures
-Skill level           Advanced
+Difficulty level      Advanced
 Mentor(s)             Mikhail Korobov, Daniel Graña, Shane Evans
 ====================  ===========
 
@@ -129,6 +130,7 @@ Support for spiders in other languages
 Brief explanation     A project that allows users to define a Scrapy spider by creating a stand alone script or executable
 Expected results      Demo spiders in a programming languge other than Python, documented API and tests.
 Required skills       Python and other programming language
+Difficulty level      Intermediate
 Mentor(s)             Shane Evans
 ====================  ===========
 
@@ -144,19 +146,19 @@ Stretch goals:
 
 .. _hadoop streaming: http://hadoop.apache.org/docs/stable1/streaming.html
 
-Multi-platform Scrapy GUI for running spiders
----------------------------------------------
+Improve Scrapyd web UI
+----------------------
 
 ====================  =========================
-Brief explanation     Develop a multi-platform GUI interface for running Scrapy spiders.
-Expected results      This interface is a companion to Scrapyd and must use (and possibly extend) the Scrapyd API. Basic features: schedule spider jobs (start, stop, pause), view/search items, view/filter/search logs, export items/logs.
-Required skills       Multi-platform Python GUI development.
-Mentor(s)             Rolando Espinoza
+Brief explanation     Make Scrapyd web UI more elegant and powerful
+Expected results      A web UI that is pleasant and efficient to use. It should allow browsing scraped items and logs using.
+Required skills       Python, Javascript, HTML/CSS
+Difficulty level      Intermediate
+Mentor(s)             Pablo Hoffman
 ====================  =========================
 
-
-Integration tests
------------------
+Scrapy integration tests
+------------------------
 
 ====================  ======================
 Brief explanation     Add integration tests for different networking scenarios 
@@ -164,7 +166,6 @@ Expected results      Be able to tests from vertical to horizontal crawling agai
 Required skills       Python, Networking and Virtualization
 Mentor(s)             Daniel Graña
 ====================  ======================
-
 
 New HTTP1.1 download handler
 ----------------------------
@@ -187,22 +188,17 @@ Current HTTP1.1 download handler depends on code shipped with Twisted that is no
 
 The idea of this task is to depart from current Twisted code looking for a design that can cover current and future needs taking in count the goal is to deal with websites that doesn't follow standards to the letter.   
 
-Refactor signal dispatcher
---------------------------
+New Scrapy signal dispatching
+-----------------------------
 
 ====================  ======================
-Brief explanation     Profile and look for alternatives to the backend of our signal dispatcher based on pydispatcher lib, Django moved out of pydispatcher by simplifying the api and improving its signal dispatching performance long time ago. `Scrapy issue #8 <https://github.com/scrapy/scrapy/issues/8>`_
+Brief explanation     Profile and look for alternatives to the backend of our signal dispatcher based on `pydispatcher`_ lib.
+Expected results      The new signal dispatching implemented, documented and tested, with backwards compatibility support.
 Required skills       Python
+Difficulty level      Intermediate
 Mentor(s)             Daniel Graña
 ====================  ======================
 
-Mentors
-=======
+Django moved out of pydispatcher by simplifying the api and improving its signal dispatching performance long time ago. `Scrapy issue #8 <https://github.com/scrapy/scrapy/issues/8>`_
 
-* Daniel Graña (@dangra)
-* Shane Evans (@shane42)
-* Pablo Hoffman (@pablohoffman)
-* Mikhail Korobov (@kmike)
-* Nicolas Ramirez (@nramirezuy)
-* Rolando Espinoza (@darkrho)
-* Paul Tremberth (@redapple)
+.. _pydispatcher: http://pydispatcher.sourceforge.net/

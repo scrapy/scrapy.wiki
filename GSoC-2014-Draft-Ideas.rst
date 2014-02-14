@@ -1,7 +1,9 @@
 Google Summer of Code - Draft Ideas
 ===================================
 
-These ideas need to be polished and better specified before moving them to the final ideas page.
+These are ideas that need to be polished and better specified before moving them to the final ideas page.
+
+.. contents::
 
 Better generator support
 ------------------------
@@ -29,6 +31,7 @@ Reading list:
 * http://www.tornadoweb.org/en/stable/gen.html
 * http://twistedmatrix.com/documents/13.0.0/core/howto/defer.html
 * https://twistedmatrix.com/trac/wiki/DeferredGenerator
+
 Improve javascript integration
 ------------------------------
 
@@ -40,3 +43,16 @@ Mentor(s)             Mikhail Korobov, Daniel Graña
 ====================  ===========
 
 .. _Splash: https://github.com/scrapinghub/splash
+
+Multi-platform Scrapy GUI for running spiders
+---------------------------------------------
+
+====================  =========================
+Brief explanation     Develop a multi-platform GUI interface for running Scrapy spiders.
+Expected results      This interface is a companion to Scrapyd and must use (and possibly extend) the Scrapyd API. Basic features: schedule spider jobs (start, stop, pause), view/search items, view/filter/search logs, export items/logs.
+Required skills       Multi-platform Python GUI development.
+Difficulty level      Intermediate
+Mentor(s)             Rolando Espinoza
+====================  =========================
+
+
