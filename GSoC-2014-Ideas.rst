@@ -107,7 +107,7 @@ Skill level            Intermediate
 Mentor(s)              Shane Evans
 =====================  ==========
 
-supports crawling in batch mode very well, i.e. a long running process starting from seed requests, extracting and following links and exporting data. Sometimes users would like to reuse the same code to extract interactively. This project provides an API to support this usage and allows scrapy extraction code to be reused from other applications.
+Scrapy supports crawling in batch mode very well, i.e. a long running process starting from seed requests, extracting and following links and exporting data. Sometimes users would like to reuse the same code to extract interactively. This project provides an API to support this usage and allows scrapy extraction code to be reused from other applications.
 
 Better IPython integration
 --------------------------
@@ -153,13 +153,10 @@ Mentor(s)             Mikhail Korobov, Daniel Graña
 Support for spiders in other languages
 --------------------------------------
 
-TODO:
-  Expected results missing
-
 ====================  ===========
 Brief explanation     A project that allows users to define a Scrapy spider by creating a stand alone script or executable
-Expected results      ---
-Required skills       Python, one other programming language and basic OS concepts such as processes, signals, etc.
+Expected results      Demo spiders in a programming languge other than Python, documented API and tests.
+Required skills       Python and other programming language
 Mentor(s)             Shane Evans
 ====================  ===========
 
