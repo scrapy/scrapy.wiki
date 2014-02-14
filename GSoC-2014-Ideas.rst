@@ -14,33 +14,16 @@ Scrapy is a very popular web crawling and scraping framework for Python (10th in
 Information for Students
 ------------------------
 
-If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-users`_ mailing list and post your questions and ideas there.
+If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-users`_ mailing list and post your questions and ideas there. You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers. All Scrapy development happens at `GitHub Scrapy repo`_.
 
-You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers.
-You can `join using the web browser <http://webchat.freenode.net/?channels=scrapy>`_ or any IRC client.
+This page contains a list of curated ideas that have passed all requirements, please add your new ideas to `GSoC-2014-Draft-Ideas`_.
 
-All Scrapy development happens at `GitHub Scrapy repo`_.
-
+.. _GSoC-2014-Draft-Ideas: https://github.com/scrapy/scrapy/wiki/GSoC-2014-Draft-Ideas
 .. _scrapy-users: https://groups.google.com/d/forum/scrapy-users
 .. _GitHub Scrapy repo: https://github.com/scrapy/scrapy
 
 Ideas
 =====
-
-Your own idea
--------------
-
-Please submit your own idea following this template, keeping in mind `these guidelines`_.
-
-.. _these guidelines: http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
-
-====================  =================================
-Brief explanation
-Expected results
-Required skills
-Difficulty level      Easy, Intermediate or Advanced
-Mentor(s)
-====================  =================================
 
 Simplified Scrapy add-ons
 -------------------------
