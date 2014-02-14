@@ -138,6 +138,7 @@ Scrapy integration tests
 Brief explanation     Add integration tests for different networking scenarios 
 Expected results      Be able to tests from vertical to horizontal crawling against websites in same and different ips respecting throttling and handling timeouts, retries, dns failures. It must be simple to define new scenarios with predefined components (websites, proxies, routers, injected error rates)
 Required skills       Python, Networking and Virtualization
+Difficulty level      Intermediate
 Mentor(s)             Daniel Graña
 ====================  ======================
 
@@ -148,6 +149,7 @@ New HTTP1.1 download handler
 Brief explanation     Replace current HTTP1.1 downloader handler with a in-house solution easily customizable to crawling needs. Current HTTP1.1 download handler depends on code shipped with Twisted that is not easily extensible by us, we ship twisted code under `scrapy.xlib.tx` to support running Scrapy in older twisted versions for distributions that doesn't ship uptodate Twisted packages. But this is an ongoing cat-mouse game, the http download handler is an essential component of a crawling framework and having no control over its release cycle leaves us with code that is hard to support. The idea of this task is to depart from current Twisted code looking for a design that can cover current and future needs taking in count the goal is to deal with websites that doesn't follow standards to the letter.   
 Expected results      A HTML parser that degrades nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_
 Required skills       Python, Twisted and HTTP protocol
+Difficulty level      Intermediate
 Mentor(s)             Daniel Graña
 ====================  ======================
 
@@ -166,7 +168,7 @@ New Scrapy signal dispatching
 Brief explanation     Profile and look for alternatives to the backend of our signal dispatcher based on `pydispatcher`_ lib. Django moved out of pydispatcher many years ago which simplified the API and improved its performance. We are looking to do the same with Scrapy. A major challenge of this task is to make the transition as seamless as possible, providing good documentation and guidelines, along with as much backwards compatibility as possible.
 Expected results      The new signal dispatching implemented, documented and tested, with backwards compatibility support.
 Required skills       Python
-Difficulty level      Intermediate
+Difficulty level      Easy
 Mentor(s)             Daniel Graña, Pablo Hoffman
 ====================  ======================
 
