@@ -129,7 +129,7 @@ Mentor(s)             Mikhail Korobov, Shane Evans
 Mikhail:
   develop IPython + Scrapy layer. It is possible to dislpay the HTML page inline in console, provide some interactive widgets and run Python code against the results. IPython 2.0 release is not too far away, and it should provide a standard protocol for such things.
 
-* An old, hacky an insecure demo of Scrapy+IPython: http://nbviewer.ipython.org/gist/kmike/9001574
+* An old, hacky an insecure demo: http://nbviewer.ipython.org/gist/kmike/9001574
 
 Profiling Scrapy
 ----------------
