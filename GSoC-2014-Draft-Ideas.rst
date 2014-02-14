@@ -1,5 +1,5 @@
-Google Summer of Code - Draft Ideas
-===================================
+Draft Ideas for Google Summer of Code 2014
+==========================================
 
 These are ideas that need to be polished and better specified before moving them to the final ideas page.
 

@@ -1,5 +1,5 @@
-Google Summer of Code 2014 - Ideas
-==================================
+Ideas for Google Summer of Code 2014
+====================================
 
 .. contents::
 
