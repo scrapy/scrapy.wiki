@@ -1,7 +1,6 @@
 Google Summer of Code - Draft Ideas
 ===================================
 
-
 These are ideas that need to be polished and better specified before moving them to the final ideas page.
 
 .. contents::
@@ -11,8 +10,6 @@ Your own idea
 
 Please submit your own idea following this template, keeping in mind `these guidelines`_.
 
-.. _these guidelines: http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
-
 ====================  =================================
 Brief explanation
 Expected results
@@ -20,6 +17,8 @@ Required skills
 Difficulty level      Easy, Intermediate or Advanced
 Mentor(s)
 ====================  =================================
+
+.. _these guidelines: http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
 
 Better generator support
 ------------------------
