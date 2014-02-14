@@ -1,6 +1,7 @@
 Google Summer of Code - Draft Ideas
 ===================================
 
+
 These are ideas that need to be polished and better specified before moving them to the final ideas page.
 
 .. contents::
