@@ -5,7 +5,7 @@ Google Summer of Code 2014 - Ideas
 
 Guidelines
 ==========
-
+ 
 Scrapy and Google Summer of Code
 --------------------------------
 
