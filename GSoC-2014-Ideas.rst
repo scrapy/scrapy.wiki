@@ -63,21 +63,28 @@ Better generator support
 ------------------------
 
 TODO:
-  This one should be better specified, "expected results" missing.
+  This one should be better specified.
 
 ====================  ===========
 Brief explanation     Improve Scrapy API using generators
-Expected results      ---
+Expected results      Scrapy should provide an easy way to build a single item from several pages, ...
 Required skills       Python, general understanding of async code, API design
 Mentor(s)             Mikhail Korobov, Rolando Espinoza
 ====================  ===========
 
-There are areas where Scrapy usability and efficiency can be improved by using generators:
+There are areas where Scrapy usability and efficiency can be improved by using generators, for example:
 
 * Integrate something like Rolando's https://github.com/darkrho/scrapy-inline-requests;
 * ensure generators are not exhausted needlessly in various places;
 * provide an easier alternative to spider_idle signal, something in line with https://github.com/scrapy/scrapy/issues/456
 * ...
+
+Reading list:
+
+* http://www.python.org/dev/peps/pep-0342/
+* http://www.tornadoweb.org/en/stable/gen.html
+* http://twistedmatrix.com/documents/13.0.0/core/howto/defer.html
+* https://twistedmatrix.com/trac/wiki/DeferredGenerator
 
 Python 3 support
 ----------------
