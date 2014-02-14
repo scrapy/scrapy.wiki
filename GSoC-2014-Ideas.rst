@@ -29,8 +29,8 @@ Simplified Scrapy add-ons
 -------------------------
 
 ====================  =================================
-Brief explanation     A unified and simplified way to hook up functionality without dealing with middlewares, pipelines or individual components
-Expected results      The add-ons functionality implemented as described in `SEP-021`_.
+Brief explanation     Scrapy currently supports many hooks and mechanisms for extending its functionality, but no single entry point for enabling and configuring them. Enabling an extension often requires modifying many settings, often in a coordinated way, which is complex and error prone. This project is meant to provide a unified and simplified way to hook up functionality without dealing with middlewares, pipelines or individual components.
+Expected results      Adding or removing extensions should be just a matter of adding or removing lines in a scrapy.cfg file. The implementation must be backward compatible with enabling extension the "old way" (ie. modifying settings directly).
 Required skills       Python, general understanding of Scrapy extensions desirable but not required
 Difficulty level      Easy
 Mentor(s)             Pablo Hoffman
@@ -46,7 +46,7 @@ Brief explanation     Finish core API cleanup and native support for per-spider 
 Expected results      Core API implemented, documented and tested, as documented in `SEP-019`_
 Required skills       Python, API design
 Difficulty level      Advanced
-Mentor(s)             Pablo Hoffman, Nicolas Ramirez
+Mentor(s)             Pablo Hoffman, Nicolas Ramirez, Daniel Graña
 ====================  =================================
 
 .. _SEP-019: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
@@ -80,7 +80,7 @@ IPython IDE for Scrapy
 Brief explanation     Develop a better IPython + Scrapy integration that would display the HTML page inline in the console, provide some interactive widgets and run Python code against the results. IPython 2.0 release is not too far away, and it should provide a standard protocol for this. Here is a `scrapy-ipython`_ proof of concept demo.
 Expected results      It should become possible to develop Scrapy spiders interactively and visually inside IPython notebooks
 Required skills       Python, JavaScript, HTML, Interface Design, Security
-Difficulty level      Intermediate
+Difficulty level      Advanced
 Mentor(s)             Mikhail Korobov, Shane Evans
 ====================  ===========
 
@@ -90,7 +90,7 @@ Scrapy benchmarking suite
 -------------------------
 
 ====================  ===========
-Brief explanation     Develop more comprehensive benchmarks. Profile and address CPU bottlenecks found. Address both known memory inefficiencies (which will be provided) and new ones uncovered.
+Brief explanation     Develop a more comprehensive benchmarking suite. Profile and address CPU bottlenecks found. Address both known memory inefficiencies (which will be provided) and new ones uncovered.
 Expected results      Reusable benchmarks, measureable performance improvements.
 Required skills       Python, Profiling, Algorithms and Data Structures
 Difficulty level      Advanced
@@ -105,7 +105,7 @@ Brief explanation     A project that allows users to define a Scrapy spider by c
 Expected results      Demo spiders in a programming languge other than Python, documented API and tests.
 Required skills       Python and other programming language
 Difficulty level      Intermediate
-Mentor(s)             Shane Evans
+Mentor(s)             Shane Evans, Pablo Hoffman
 ====================  ===========
 
 Scrapy has a lot of useful functionality not available in frameworks for other programming languages. The goal of this project is to allow developers to write spiders simply and easily in any programming language, while permitting Scrapy to manage concurrency, scheduling, item exporting, caching, etc. This project takes inspiration from `hadoop streaming`_, a utility allowing hadoop mapreduce jobs to be written in any language.
@@ -124,8 +124,8 @@ Modern Scrapyd Web UI
 ---------------------
 
 ====================  =========================
-Brief explanation     Currently, Scrapyd lack of popularity is mainly due to the poor web UI. The goal of this task is to make the UI more beautiful and powerful.
-Expected results      A web UI that is pleasant and efficient to use. It should allow browsing scraped items and logs using.
+Brief explanation     Scrapyd is an application to deploy and run Scrapy spiders, with a HTTP API and web UI. The web UI is very poor, just static HTMLs with no styling at all. The goal of this task is to make the UI prettier and more powerful.
+Expected results      A web UI that is pleasant and efficient to use. It should allow browsing scraped items and logs.
 Required skills       Python, Javascript, HTML/CSS
 Difficulty level      Intermediate
 Mentor(s)             Pablo Hoffman
