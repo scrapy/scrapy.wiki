@@ -1,27 +1,38 @@
 Google Summer of Code 2014 - Ideas
 ==================================
 
-Scrapy is a fast high-level web crawling and scraping framework, to write spiders for crawling and extracting structed data from websites. Scrapy has a healthy and active community of developers.
-
 .. contents::
 
-Getting involved
-================
+Guidelines
+==========
+
+Scrapy and Google Summer of Code
+--------------------------------
+
+Scrapy is a very popular web crawling and scraping framework for Python (top 10th most trending Python project on Github) used to write spiders for crawling and extracting data from websites. Scrapy has a healthy and active community, and it's applying for its first Google Summer of Code in 2014.
+
+Information for Students
+------------------------
 
 If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-developers`_ mailing list and post any questions, comments, etc. there.
-
-.. _scrapy-developers: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
 
 You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers.
 You can `join using the web browser <http://webchat.freenode.net/?channels=scrapy>`_ or any IRC client.
 
-All Scrapy development happens at GitHub:
-https://github.com/scrapy/scrapy
+All Scrapy development happens at `GitHub Scrapy repo`_.
 
-Adding ideas
-============
+.. _scrapy-developers: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
+.. _GitHub Scrapy repo: https://github.com/scrapy/scrapy
 
-Please follow this template:
+Ideas
+=====
+
+Your own idea
+-------------
+
+Please submit your own idea following this template, keeping in mind `these guidelines`_.
+
+.. _these guidelines: http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
 
 ====================  =================================
 Brief explanation
@@ -29,11 +40,6 @@ Expected results
 Required skills
 Mentor(s)
 ====================  =================================
-
-For more information on conventions and best practices see: http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
-
-Ideas for GSoC 2014
-===================
 
 Add-ons (SEP-021)
 -----------------
