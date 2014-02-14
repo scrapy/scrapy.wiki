@@ -1,1 +1,14 @@
-Ideas that need to be further defined
+Google Summer of Code - Draft Ideas
+===================================
+
+Improve javascript integration
+------------------------------
+
+====================  ===========
+Brief explanation     Improve Javascript integration by using `Splash`_ to render and execute Javascript.
+Expected results      A Scrapy middleware to integrate with `Splash`_
+Required skills       Scrapy
+Mentor(s)             Mikhail Korobov, Daniel Graña
+====================  ===========
+
+.. _Splash: https://github.com/scrapinghub/splash
