@@ -1,0 +1,40 @@
+Google Summer of Code - Draft Ideas
+===================================
+
+Better generator support
+------------------------
+
+TODO:
+  This one should be better specified.
+
+====================  ===========
+Brief explanation     Improve Scrapy API using generators
+Expected results      Scrapy should provide an easy way to build a single item from several pages, ...
+Required skills       Python, general understanding of async code, API design
+Mentor(s)             Mikhail Korobov, Rolando Espinoza
+====================  ===========
+
+There are areas where Scrapy usability and efficiency can be improved by using generators, for example:
+
+* Integrate something like Rolando's https://github.com/darkrho/scrapy-inline-requests;
+* ensure generators are not exhausted needlessly in various places;
+* provide an easier alternative to spider_idle signal, something in line with https://github.com/scrapy/scrapy/issues/456
+* ...
+
+Reading list:
+
+* http://www.python.org/dev/peps/pep-0342/
+* http://www.tornadoweb.org/en/stable/gen.html
+* http://twistedmatrix.com/documents/13.0.0/core/howto/defer.html
+* https://twistedmatrix.com/trac/wiki/DeferredGenerator
+Improve javascript integration
+------------------------------
+
+====================  ===========
+Brief explanation     Improve Javascript integration by using `Splash`_ to render and execute Javascript.
+Expected results      A Scrapy middleware to integrate with `Splash`_
+Required skills       Scrapy
+Mentor(s)             Mikhail Korobov, Daniel Graña
+====================  ===========
+
+.. _Splash: https://github.com/scrapinghub/splash
