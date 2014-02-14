@@ -1,6 +1,8 @@
 Google Summer of Code - Draft Ideas
 ===================================
 
+These ideas need to be polished and better specified before moving them to the final ideas page.
+
 Better generator support
 ------------------------
 
