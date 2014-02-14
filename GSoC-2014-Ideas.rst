@@ -8,12 +8,15 @@ Scrapy is a fast high-level web crawling and scraping framework, to write spider
 Getting involved
 ================
 
-If you're interested in participating in GSoC 2014 as a student, you should join the Scrapy Developers mailing list: http://groups.google.com/group/scrapy-developers and post any questions, comments, etc. there.
+If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-developers`_ mailing list and post any questions, comments, etc. there.
+
+.. _scrapy-developers: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
 
 You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers.
 You can `join using the web browser <http://webchat.freenode.net/?channels=scrapy>`_ or any IRC client.
 
-All Scrapy development happens here at GitHub.
+All Scrapy development happens at GitHub:
+https://github.com/scrapy/scrapy
 
 Adding ideas
 ============
@@ -21,10 +24,10 @@ Adding ideas
 Please follow this template:
 
 ====================  =================================
-Brief explanation     -
-Expected results      -
-Required skills       -
-Mentor(s)             -
+Brief explanation
+Expected results
+Required skills
+Mentor(s)
 ====================  =================================
 
 See http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
@@ -36,53 +39,31 @@ Add-ons (SEP-021)
 -----------------
 
 ====================  =================================
-Brief explanation     Simplified extensions architecture
+Brief explanation     Simplified architecture for extensions
 Expected results      The add-ons functionality implemented as described in `SEP-021`_
-Required skills       Python, some basic understanding of Scrapy extensions
+Required skills       Python, general understanding of Scrapy extensions desirable but not required
 Mentor(s)             Pablo Hoffman
 ====================  =================================
 
 .. _SEP-021: https://github.com/scrapy/scrapy/blob/master/sep/sep-021.rst
 
-In other words, make it easier to plug new functionality to Scrapy projects
-which should encourage more writing more (and better) extensions
-
-Per-spider settings (SEP-19)
-----------------------------
+Core API cleanup & per-spider settings (SEP-19)
+-----------------------------------------------
 
 ====================  =================================
-Brief explanation     add support for overriding settings per-spider
-Expected results      ---
-Required skills       --- 
-Mentor(s)             Pablo Hoffman or Nicolas Ramirez
+Brief explanation     Finish core API cleanup and native support for per-spider settings
+Expected results      Core API implemented, documented and tested, as documented in `SEP-019`_
+Required skills       Python
+Mentor(s)             Pablo Hoffman, Nicolas Ramirez
 ====================  =================================
 
-This is a proposal to add support for overriding settings per-spiders in a consistent way.
-
-In short, you will be able to override settings (on a per-spider basis) by implementing a class method in your spider::
-
-    def MySpider(BaseSpider):
-    
-        @classmethod
-        def custom_settings(cls):
-            return {
-                "DOWNLOAD_DELAY": 5.0,
-                "RETRY_ENABLED": False,
-            }
-
-What this solves:
-
-* support true overridable per-spider settings, from both command-line usage and library mode
-* support for accessing settings from spiders (currently not supported without hacky code)
-* avoids mistakenly believing you can change settings after they have been populated (you can, but they won't have any effect)
-
-More details and some implementation proposals can be found in https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
+.. _SEP-019: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
 
 Better generator support
 ------------------------
 
-Pablo:
-  This one should be better specified.
+TODO:
+  This one should be better specified, "expected results" missing.
 
 ====================  ===========
 Brief explanation     Improve Scrapy API using generators
@@ -104,7 +85,7 @@ Python 3 support
 ====================  ===========
 Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibility
 Expected results      Scrapy testing suite should pass many tests and basic spider should work under Python 3.3
-Required skills       Python, Testing, Communication skills
+Required skills       Python 2 & 3, Testing, Communication skills
 Mentor(s)             Mikhail Korobov
 ====================  ===========
 
@@ -130,6 +111,9 @@ supports crawling in batch mode very well, i.e. a long running process starting 
 
 Better IPython integration
 --------------------------
+
+TODO:
+  Expected results missing
 
 ====================  ===========
 Brief explanation     Create a better UI for developing Scrapy spiders using IPython
@@ -168,6 +152,9 @@ Mentor(s)             Mikhail Korobov, Daniel Graña
 
 Support for spiders in other languages
 --------------------------------------
+
+TODO:
+  Expected results missing
 
 ====================  ===========
 Brief explanation     A project that allows users to define a Scrapy spider by creating a stand alone script or executable
