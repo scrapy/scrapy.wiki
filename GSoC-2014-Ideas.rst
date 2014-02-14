@@ -59,12 +59,12 @@ Python 3 support
 ====================  ===========
 Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibility
 Expected results      Scrapy testing suite should pass most tests and basic spider should work under Python 3.3, at least on Linux (ideally also on Mac/Windows).
-Required skills       Python 2 & 3, Testing, Communication skills
+Required skills       Python 2 & 3, some Testing and Twisted background
 Difficulty level      Advanced
 Mentor(s)             Mikhail Korobov
 ====================  ===========
 
-The main challenge with this task is that Twisted (a library that Scrapy is built upon) does not yet support Python 3, and Twisted is quite large. However, Scrapy only uses a (very small) subset of its functoinality. Students working on this task should be prepared to port (or drop) certain parts of Twisted that do not yet support Python 3.
+The main challenge with this task is that Twisted (a library that Scrapy is built upon) does not yet support Python 3, and Twisted is quite large. However, Scrapy only uses a (very small) subset of its functionality. Students working on this task should be prepared to port (or drop) certain parts of Twisted that do not yet support Python 3.
 
 HTTP API for Scrapy spiders
 ---------------------------
@@ -72,28 +72,25 @@ HTTP API for Scrapy spiders
 =====================  ==========
 Brief explanation      Write an HTTP API that wraps any Scrapy spider, it should accept Requests, execute them in Scrapy, and return data extracted by the spider.
 Expected results       Working server, Twisted API, docs and tests.
-Required skills        Python, Twisted, Scrapy
+Required skills        Python, Twisted (desired), Scrapy basics
 Difficulty level       Intermediate
 Mentor(s)              Shane Evans
 =====================  ==========
 
 Scrapy supports crawling in batch mode very well, i.e. a long running process starting from seed requests, extracting and following links and exporting data. Sometimes users would like to reuse the same code to extract interactively. This project provides an API to support this usage and allows scrapy extraction code to be reused from other applications.
 
-Better IPython integration
---------------------------
+IPython IDE for Scrapy
+----------------------
 
 ====================  ===========
-Brief explanation     Create a better UI for developing Scrapy spiders using IPython
-Expected results      IPython extension for visual development of Scrapy spiders
+Brief explanation     Develop a better IPython + Scrapy integration that would display the HTML page inline in the console, provide some interactive widgets and run Python code against the results. IPython 2.0 release is not too far away, and it should provide a standard protocol for this. Here is a `scrapy-ipython`_ proof of concept demo.
+Expected results      It should become possible to develop Scrapy spiders interactively and visually inside IPython notebooks
 Required skills       Python, JavaScript, HTML, Interface Design, Security
 Difficulty level      Intermediate
 Mentor(s)             Mikhail Korobov, Shane Evans
 ====================  ===========
 
-Mikhail:
-  develop IPython + Scrapy layer. It is possible to dislpay the HTML page inline in console, provide some interactive widgets and run Python code against the results. IPython 2.0 release is not too far away, and it should provide a standard protocol for such things.
-
-* An old, hacky an insecure demo: http://nbviewer.ipython.org/gist/kmike/9001574
+.. _scrapy-ipython: http://nbviewer.ipython.org/gist/kmike/9001574
 
 Scrapy benchmarking suite
 -------------------------
