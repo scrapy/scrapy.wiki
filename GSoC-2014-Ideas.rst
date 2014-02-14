@@ -42,8 +42,8 @@ Difficulty level      Easy, Intermediate or Advanced
 Mentor(s)
 ====================  =================================
 
-Simplified Scrapy framework add-ons
------------------------------------
+Simplified Scrapy add-ons
+-------------------------
 
 ====================  =================================
 Brief explanation     A unified and simplified way to hook up functionality without dealing with middlewares, pipelines or individual components
