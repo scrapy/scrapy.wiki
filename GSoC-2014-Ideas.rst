@@ -30,7 +30,7 @@ Required skills
 Mentor(s)
 ====================  =================================
 
-See http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
+For more information on conventions and best practices see: http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
 
 Ideas for GSoC 2014
 ===================
