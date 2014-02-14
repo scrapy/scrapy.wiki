@@ -128,7 +128,8 @@ Support for spiders in other languages
 ====================  ===========
 Brief explanation     A project that allows users to define a Scrapy spider by creating a stand alone script or executable
 Expected results      Demo spiders in a programming languge other than Python, documented API and tests.
-Required skills       Python and other programming language
+Difficulty level      Intermediate
+Required skills       Python and other programming language. Little Scrapy knowledge required
 Mentor(s)             Shane Evans
 ====================  ===========
 
