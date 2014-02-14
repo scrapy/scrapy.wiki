@@ -95,8 +95,8 @@ Mikhail:
 
 * An old, hacky an insecure demo: http://nbviewer.ipython.org/gist/kmike/9001574
 
-Profiling Scrapy
-----------------
+Scrapy benchmarking suite
+-------------------------
 
 ====================  ===========
 Brief explanation     Develop more comprehensive benchmarks. Profile and address CPU bottlenecks found. Address both known memory inefficiencies (which will be provided) and new ones uncovered.
@@ -129,11 +129,11 @@ Stretch goals:
 
 .. _hadoop streaming: http://hadoop.apache.org/docs/stable1/streaming.html
 
-Improve Scrapyd web UI
-----------------------
+Modern Scrapyd Web UI
+---------------------
 
 ====================  =========================
-Brief explanation     Make Scrapyd web UI more elegant and powerful
+Brief explanation     Currently, Scrapyd lack of popularity is mainly due to the poor web UI. The goal of this task is to make the UI more beautiful and powerful.
 Expected results      A web UI that is pleasant and efficient to use. It should allow browsing scraped items and logs using.
 Required skills       Python, Javascript, HTML/CSS
 Difficulty level      Intermediate
