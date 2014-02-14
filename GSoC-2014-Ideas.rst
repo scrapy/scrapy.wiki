@@ -9,12 +9,12 @@ Guidelines
 Scrapy and Google Summer of Code
 --------------------------------
 
-Scrapy is a very popular web crawling and scraping framework for Python (top 10th most trending Python project on Github) used to write spiders for crawling and extracting data from websites. Scrapy has a healthy and active community, and it's applying for its first Google Summer of Code in 2014.
+Scrapy is a very popular web crawling and scraping framework for Python (10th in Github most trending Python projects) used to write spiders for crawling and extracting data from websites. Scrapy has a healthy and active community, and it's applying for its first Google Summer of Code in 2014.
 
 Information for Students
 ------------------------
 
-If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-users`_ mailing list and post your questions or ideas there.
+If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-users`_ mailing list and post your questions and ideas there.
 
 You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers.
 You can `join using the web browser <http://webchat.freenode.net/?channels=scrapy>`_ or any IRC client.
