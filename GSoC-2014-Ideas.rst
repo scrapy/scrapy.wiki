@@ -129,14 +129,12 @@ Profiling Scrapy
 ----------------
 
 ====================  ===========
-Brief explanation     Develop more comprehensive benchmarks. Profile and address CPU bottlenecks found. Address both known memory inefficiencies and new ones uncovered.
-Expected results      Measureable performance improvements.
+Brief explanation     Develop more comprehensive benchmarks. Profile and address CPU bottlenecks found. Address both known memory inefficiencies (which will be provided) and new ones uncovered.
+Expected results      Reusable benchmarks, measureable performance improvements.
 Required skills       Python, Profiling, Algorithms and Data Structures
 Skill level           Advanced
 Mentor(s)             Mikhail Korobov, Daniel Graña, Shane Evans
 ====================  ===========
-
-Profile scrapy, benchmark it, find hot spots and fix them. Memory usage can be optimized as well. Maybe setup the benchmarking infrastructure.
 
 Improve javascript integration
 ------------------------------
