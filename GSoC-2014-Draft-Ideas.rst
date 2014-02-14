@@ -52,7 +52,7 @@ Brief explanation     Develop a multi-platform GUI interface for running Scrapy 
 Expected results      This interface is a companion to Scrapyd and must use (and possibly extend) the Scrapyd API. Basic features: schedule spider jobs (start, stop, pause), view/search items, view/filter/search logs, export items/logs.
 Required skills       Multi-platform Python GUI development.
 Difficulty level      Intermediate
-Mentor(s)             Rolando Espinoza
+Mentor(s)             
 ====================  =========================
 
 
