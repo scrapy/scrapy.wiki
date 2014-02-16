@@ -1,7 +1,7 @@
 Draft Ideas for Google Summer of Code 2014
 ==========================================
 
-These are ideas that need to be polished and better specified before moving them to the final ideas page.
+These are ideas that didn't make it to the list of final list for GSoC 2014, either because they need to be polished (or better specified) or because the scope wasn't suitable for 3 months of work.
 
 .. contents::
 
