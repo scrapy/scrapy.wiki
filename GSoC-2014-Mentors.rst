@@ -8,7 +8,8 @@ Daniel Graña
 
 =============== ======
 IRC nickname    dangra
-Github nickname https://github.com/dangra
+Github          https://github.com/dangra
+Timezone        UTC-2
 =============== ======
 
 .. _mikhail:
@@ -18,7 +19,8 @@ Mikhail Korobov
 
 =============== ======
 IRC nickname    kmike
-Github nickname https://github.com/kmike
+Github          https://github.com/kmike
+Timezone        UTC+6
 =============== ======
 
 .. _nicolas:
@@ -27,7 +29,8 @@ Nicolas Ramirez
 ---------------
 
 =============== ======
-Github nickname https://github.com/nramirezuy
+Github          https://github.com/nramirezuy
+Timezone        UTC-2
 =============== ======
 
 .. _pablo:
@@ -37,7 +40,8 @@ Pablo Hoffman
 
 =============== ======
 IRC nickname    phoffman
-Github nickname https://github.com/pablohoffman
+Github          https://github.com/pablohoffman
+Timezone        UTC-2
 =============== ======
 
 .. _paul:
@@ -47,7 +51,8 @@ Paul Tremberth
 
 =============== ======
 IRC nickname    ptremberth
-Github nickname https://github.com/redapple
+Github          https://github.com/redapple
+Timezone        UTC+1
 =============== ======
 
 .. _rolando:
@@ -57,7 +62,8 @@ Rolando Espinoza
 
 =============== ======
 IRC nickname    darkrho
-Github nickname https://github.com/darkrho
+Github          https://github.com/darkrho
+Timezone        UTC-4
 =============== ======
 
 .. _shane:
@@ -67,5 +73,6 @@ Shane Evans
 
 =============== ======
 IRC nickname    shane42
-Github nickname https://github.com/shane42
+Github          https://github.com/shane42
+Timezone        UTC+0
 =============== ======
