@@ -14,9 +14,9 @@ Scrapy is a very popular web crawling and scraping framework for Python (10th in
 Information for Students
 ------------------------
 
-If you're interested in participating in GSoC 2014 as a student, you should join the |scrapy-users|_ mailing list and post your questions and ideas there. You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers. All Scrapy development happens at |GitHub Scrapy repo|_.
+If you're interested in participating in GSoC 2014 as a student, you should join the `scrapy-users`_ mailing list and post your questions and ideas there. You can also join the **#scrapy** IRC channel at **Freenode** to chat with other Scrapy users & developers. All Scrapy development happens at `GitHub Scrapy repo`_.
 
-This page contains a list of curated ideas that have passed all requirements, please add your new ideas to |GSoC-2014-Draft-Ideas|_.
+This page contains a list of curated ideas that have passed all requirements, please add your new ideas to `GSoC-2014-Draft-Ideas`_.
 
 .. _GSoC-2014-Draft-Ideas: https://github.com/scrapy/scrapy/wiki/GSoC-2014-Draft-Ideas
 .. _scrapy-users: https://groups.google.com/d/forum/scrapy-users
@@ -43,7 +43,7 @@ Scrapy Core API cleanup & per-spider settings
 
 ====================  =================================
 Brief explanation     Finish core API cleanup and native support for per-spider settings. This task will involve some refactoring, keeping backwards compatibility for the most popular features. It will require either knowledge of Scrapy internals or some time to get acquainted with them. It should still fit into a 3-month project either way, for a student with the right skill set and motivation.
-Expected results      Core API implemented, documented and tested, as documented in |SEP-019|_
+Expected results      Core API implemented, documented and tested, as documented in `SEP-019`_
 Required skills       Python, API design
 Difficulty level      Advanced
 Mentor(s)             |pablo|_, |nicolas|_, |daniel|_
@@ -77,7 +77,7 @@ IPython IDE for Scrapy
 ----------------------
 
 ====================  ===========
-Brief explanation     Develop a better IPython + Scrapy integration that would display the HTML page inline in the console, provide some interactive widgets and run Python code against the results. IPython 2.0 release is not too far away, and it should provide a standard protocol for this. Here is a |scrapy-ipython|_ proof of concept demo.
+Brief explanation     Develop a better IPython + Scrapy integration that would display the HTML page inline in the console, provide some interactive widgets and run Python code against the results. IPython 2.0 release is not too far away, and it should provide a standard protocol for this. Here is a `scrapy-ipython`_ proof of concept demo.
 Expected results      It should become possible to develop Scrapy spiders interactively and visually inside IPython notebooks
 Required skills       Python, JavaScript, HTML, Interface Design, Security
 Difficulty level      Advanced
@@ -108,7 +108,7 @@ Difficulty level      Intermediate
 Mentor(s)             |shane|_, |pablo|_
 ====================  ===========
 
-Scrapy has a lot of useful functionality not available in frameworks for other programming languages. The goal of this project is to allow developers to write spiders simply and easily in any programming language, while permitting Scrapy to manage concurrency, scheduling, item exporting, caching, etc. This project takes inspiration from |hadoop streaming|_, a utility allowing hadoop mapreduce jobs to be written in any language.
+Scrapy has a lot of useful functionality not available in frameworks for other programming languages. The goal of this project is to allow developers to write spiders simply and easily in any programming language, while permitting Scrapy to manage concurrency, scheduling, item exporting, caching, etc. This project takes inspiration from `hadoop streaming`_, a utility allowing hadoop mapreduce jobs to be written in any language.
 
 This task will involve writing a Scrapy spider that forks a process and communicates with it using a protocol that needs to be defined and documented. It should also allow for crashed processes to be restarted without stopping the crawl.
 
@@ -147,7 +147,7 @@ New HTTP/1.1 download handler
 
 ====================  ======================
 Brief explanation     Replace current HTTP1.1 downloader handler with a in-house solution easily customizable to crawling needs. Current HTTP1.1 download handler depends on code shipped with Twisted that is not easily extensible by us, we ship twisted code under `scrapy.xlib.tx` to support running Scrapy in older twisted versions for distributions that doesn't ship uptodate Twisted packages. But this is an ongoing cat-mouse game, the http download handler is an essential component of a crawling framework and having no control over its release cycle leaves us with code that is hard to support. The idea of this task is to depart from current Twisted code looking for a design that can cover current and future needs taking in count the goal is to deal with websites that doesn't follow standards to the letter.   
-Expected results      A HTML parser that degrades nicely to |parse invalid responses|_, filtering out the |offending headers|_ and |cookies|_ as browsers does. It must be able to avoid downloading responses bigger than a |size limit|_, it can be configured to |throttle bandwidth|_ used per download, and if there is enough time it can lay out the interface to |response streaming|_
+Expected results      A HTTP parser that degrades nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_
 Required skills       Python, Twisted and HTTP protocol
 Difficulty level      Advanced
 Mentor(s)             |daniel|_
@@ -165,7 +165,7 @@ New Scrapy signal dispatching
 -----------------------------
 
 ====================  ======================
-Brief explanation     Profile and look for alternatives to the backend of our signal dispatcher based on |pydispatcher|_ lib. Django moved out of pydispatcher many years ago which simplified the API and improved its performance. We are looking to do the same with Scrapy. A major challenge of this task is to make the transition as seamless as possible, providing good documentation and guidelines, along with as much backwards compatibility as possible.
+Brief explanation     Profile and look for alternatives to the backend of our signal dispatcher based on `pydispatcher`_ lib. Django moved out of pydispatcher many years ago which simplified the API and improved its performance. We are looking to do the same with Scrapy. A major challenge of this task is to make the transition as seamless as possible, providing good documentation and guidelines, along with as much backwards compatibility as possible.
 Expected results      The new signal dispatching implemented, documented and tested, with backwards compatibility support.
 Required skills       Python
 Difficulty level      Easy
