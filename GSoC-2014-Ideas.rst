@@ -5,7 +5,7 @@ Ideas for Google Summer of Code 2014
 
 Guidelines
 ==========
- 
+
 Scrapy and Google Summer of Code
 --------------------------------
 
@@ -33,7 +33,7 @@ Brief explanation     Scrapy currently supports many hooks and mechanisms for ex
 Expected results      Adding or removing extensions should be just a matter of adding or removing lines in a scrapy.cfg file. The implementation must be backward compatible with enabling extension the "old way" (ie. modifying settings directly).
 Required skills       Python, general understanding of Scrapy extensions desirable but not required
 Difficulty level      Easy
-Mentor(s)             Pablo Hoffman
+Mentor(s)             :ref:`pablo`
 ====================  =================================
 
 .. _SEP-021: https://github.com/scrapy/scrapy/blob/master/sep/sep-021.rst
@@ -46,7 +46,7 @@ Brief explanation     Finish core API cleanup and native support for per-spider 
 Expected results      Core API implemented, documented and tested, as documented in `SEP-019`_
 Required skills       Python, API design
 Difficulty level      Advanced
-Mentor(s)             Pablo Hoffman, Nicolas Ramirez, Daniel Graña
+Mentor(s)             :ref:`pablo`, :ref:`nicolas`, :ref:`daniel`
 ====================  =================================
 
 .. _SEP-019: https://github.com/scrapy/scrapy/blob/master/sep/sep-019.rst
@@ -59,7 +59,7 @@ Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibilit
 Expected results      Scrapy testing suite should pass most tests and basic spider should work under Python 3.3, at least on Linux (ideally also on Mac/Windows).
 Required skills       Python 2 & 3, some Testing and Twisted background
 Difficulty level      Intermediate
-Mentor(s)             Mikhail Korobov
+Mentor(s)             :ref:`mikhail`
 ====================  ===========
 
 HTTP API for Scrapy spiders
@@ -70,7 +70,7 @@ Brief explanation      Write an HTTP API that wraps any Scrapy spider, it should
 Expected results       Working server, Twisted API, docs and tests.
 Required skills        Python, Twisted (desired), Scrapy basics
 Difficulty level       Intermediate
-Mentor(s)              Shane Evans
+Mentor(s)              :ref:`shane`
 =====================  ==========
 
 IPython IDE for Scrapy
@@ -81,7 +81,7 @@ Brief explanation     Develop a better IPython + Scrapy integration that would d
 Expected results      It should become possible to develop Scrapy spiders interactively and visually inside IPython notebooks
 Required skills       Python, JavaScript, HTML, Interface Design, Security
 Difficulty level      Advanced
-Mentor(s)             Mikhail Korobov, Shane Evans
+Mentor(s)             :ref:`mikhail`, :ref:`shane`
 ====================  ===========
 
 .. _scrapy-ipython: http://nbviewer.ipython.org/gist/kmike/9001574
@@ -94,7 +94,7 @@ Brief explanation     Develop a more comprehensive benchmarking suite. Profile a
 Expected results      Reusable benchmarks, measureable performance improvements.
 Required skills       Python, Profiling, Algorithms and Data Structures
 Difficulty level      Advanced
-Mentor(s)             Mikhail Korobov, Daniel Graña, Shane Evans
+Mentor(s)             :ref:`mikhail`, :ref:`daniel`, :ref:`shane`
 ====================  ===========
 
 Support for spiders in other languages
@@ -105,7 +105,7 @@ Brief explanation     A project that allows users to define a Scrapy spider by c
 Expected results      Demo spiders in a programming languge other than Python, documented API and tests.
 Required skills       Python and other programming language
 Difficulty level      Intermediate
-Mentor(s)             Shane Evans, Pablo Hoffman
+Mentor(s)             :ref:`shane`, :ref:`pablo`
 ====================  ===========
 
 Scrapy has a lot of useful functionality not available in frameworks for other programming languages. The goal of this project is to allow developers to write spiders simply and easily in any programming language, while permitting Scrapy to manage concurrency, scheduling, item exporting, caching, etc. This project takes inspiration from `hadoop streaming`_, a utility allowing hadoop mapreduce jobs to be written in any language.
@@ -128,7 +128,7 @@ Brief explanation     Scrapyd is an application to deploy and run Scrapy spiders
 Expected results      A web UI that is pleasant and efficient to use. It should allow browsing scraped items and logs.
 Required skills       Python, Javascript, HTML/CSS
 Difficulty level      Easy
-Mentor(s)             Pablo Hoffman
+Mentor(s)             :ref:`pablo`
 ====================  =========================
 
 Scrapy integration tests
@@ -139,7 +139,7 @@ Brief explanation     Add integration tests for different networking scenarios
 Expected results      Be able to tests from vertical to horizontal crawling against websites in same and different ips respecting throttling and handling timeouts, retries, dns failures. It must be simple to define new scenarios with predefined components (websites, proxies, routers, injected error rates)
 Required skills       Python, Networking and Virtualization
 Difficulty level      Intermediate
-Mentor(s)             Daniel Graña
+Mentor(s)             :ref:`daniel`
 ====================  ======================
 
 New HTTP/1.1 download handler
@@ -150,7 +150,7 @@ Brief explanation     Replace current HTTP1.1 downloader handler with a in-house
 Expected results      A HTML parser that degrades nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_
 Required skills       Python, Twisted and HTTP protocol
 Difficulty level      Advanced
-Mentor(s)             Daniel Graña
+Mentor(s)             :ref:`daniel`
 ====================  ======================
 
 .. _parse invalid responses: https://github.com/scrapy/scrapy/issues/345
@@ -169,7 +169,7 @@ Brief explanation     Profile and look for alternatives to the backend of our si
 Expected results      The new signal dispatching implemented, documented and tested, with backwards compatibility support.
 Required skills       Python
 Difficulty level      Easy
-Mentor(s)             Daniel Graña, Pablo Hoffman
+Mentor(s)             :ref:`daniel`, :ref:`pablo`
 ====================  ======================
 
 .. _pydispatcher: http://pydispatcher.sourceforge.net/
