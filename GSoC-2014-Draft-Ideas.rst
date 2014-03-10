@@ -70,4 +70,13 @@ Difficulty level      Intermediate
 Mentor(s)             
 ====================  =========================
 
+Building Social Spiders to better Crawl Social Networks
+--------------------------------------------------------
 
+====================  =================================
+Brief explanation     Build Scrapy Spiders able to better extract content from Social Networks (target networks: Facebook, Google+, Twitter, Youtube and others if time suits us)
+Expected results      Scrapy Spider classes easily put in use of the developer to crawl social networks
+Required skills       Python Programming - Regular Expressions Background
+Difficulty level      Intermediate
+Mentor(s)
+====================  =================================
