@@ -81,6 +81,7 @@ Portuguese Slides:
 * [scrapy-inline-requests](https://pypi.python.org/pypi/scrapy-inline-requests) - provides a decorator to write spider callbacks which performs multiple requests without the need to write multiple callbacks for each request
 * [scrapy-redis](https://pypi.python.org/pypi/scrapy-redis) - providesRedis-backed components for Scrapy
 * [Scrapy-related libraries on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=scrapy&submit=search)
+* [Scrapy_cn](https://github.com/addwork/scrapy_cn) - provided a demo to sovle encoding problems(utf-8).
 
 ## Companies using Scrapy
 
