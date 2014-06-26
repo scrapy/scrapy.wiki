@@ -43,8 +43,8 @@ $ git push origin master 0.26 --tags
 ## Send announcement
 
  * announce in:
-   * [Tweet](http://twitter/ScrapyProject)
-   * [scrapy-users group](http://groups.google.com/group/scrapy-users)
+   * [Tweet](https://twitter.com/ScrapyProject)
+   * [scrapy-users group](https://groups.google.com/group/scrapy-users)
  * change `#scrapy` IRC channel topic:
    * `/msg ChanServ topic #scrapy Welcome to Scrapy - Say "Hi!" and ask. Latest stable release is Scrapy 0.24.1 - Easy tasks http://git.io/VpGt-w`
 
