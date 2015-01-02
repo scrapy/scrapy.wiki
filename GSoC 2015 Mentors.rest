@@ -1,4 +1,4 @@
-Mentors for Google Summer of Code 2014
+Mentors for Google Summer of Code 2015
 ======================================
 
 .. _daniel:
