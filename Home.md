@@ -42,6 +42,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [How to use Scrapy, Tor with multiple user agents](http://pkmishra.github.io/blog/2013/03/18/how-to-run-scrapy-with-TOR-and-multiple-browser-agents-part-1-mac/)
 * [(Russian, 2011) Собираем данные с помощью Scrapy](http://habrahabr.ru/post/115710/)
 * [How to Run Scrapy Spiders on Cloud Using Heroku and Redis](http://www.seckintozlu.com/1148-how-to-run-scrapy-spiders-on-the-cloud-using-heroku-and-redis.html)
+* [Web Scraping With Scrapy and MongoDB](https://realpython.com/blog/python/web-scraping-with-scrapy-and-mongodb/)
 
 ## Videos
 
