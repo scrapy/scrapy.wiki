@@ -41,6 +41,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Convert relative paths to absolute paths](http://stackoverflow.com/questions/6499603/python-scrapy-convert-relative-paths-to-absolute-paths)
 * [How to use Scrapy, Tor with multiple user agents](http://pkmishra.github.io/blog/2013/03/18/how-to-run-scrapy-with-TOR-and-multiple-browser-agents-part-1-mac/)
 * [(Russian, 2011) Собираем данные с помощью Scrapy](http://habrahabr.ru/post/115710/)
+* [How to Run Scrapy Spiders on Cloud Using Heroku and Redis](http://www.seckintozlu.com/1148-how-to-run-scrapy-spiders-on-the-cloud-using-heroku-and-redis.html)
 
 ## Videos
 
