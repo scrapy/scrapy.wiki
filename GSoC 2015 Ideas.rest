@@ -98,17 +98,6 @@ Stretch goals:
 
 .. _hadoop streaming: http://hadoop.apache.org/docs/stable1/streaming.html
 
-Modern Scrapyd Web UI
----------------------
-
-====================  =========================
-Brief explanation     Scrapyd is an application to deploy and run Scrapy spiders, with a HTTP API and web UI. The web UI is very poor, just static HTMLs with no styling at all. The goal of this task is to make the UI prettier and more powerful.
-Expected results      A web UI that is pleasant and efficient to use. It should allow browsing scraped items and logs.
-Required skills       Python, Javascript, HTML/CSS
-Difficulty level      Easy
-Mentor(s)             |pablo|_
-====================  =========================
-
 Scrapy integration tests
 ------------------------
 
