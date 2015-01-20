@@ -114,7 +114,8 @@ New HTTP/1.1 download handler
 
 ====================  ======================
 Brief explanation     Replace current HTTP1.1 downloader handler with a in-house solution easily customizable to crawling needs. Current HTTP1.1 download handler depends on code shipped with Twisted that is not easily extensible by us, we ship twisted code under `scrapy.xlib.tx` to support running Scrapy in older twisted versions for distributions that doesn't ship uptodate Twisted packages. But this is an ongoing cat-mouse game, the http download handler is an essential component of a crawling framework and having no control over its release cycle leaves us with code that is hard to support. The idea of this task is to depart from current Twisted code looking for a design that can cover current and future needs taking in count the goal is to deal with websites that don't follow standards to the letter.   
-Expected results      A HTTP parser that degrades nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_ and support features such as http pipelining
+Expected results      A HTTP parser that degrades nicely to `parse invalid responses`_, filtering out the `offending headers`_ and `cookies`_ as browsers does. It must be able to avoid downloading responses bigger than a `size limit`_, it can be configured to `throttle bandwidth`_ used per download, and if there is enough time it can lay out the interface to `response streaming`_ and support features such as `HTTP pipelining`_
+
 Required skills       Python, Twisted and HTTP protocol
 Difficulty level      Advanced
 Mentor(s)             |daniel|_
@@ -126,7 +127,7 @@ Mentor(s)             |daniel|_
 .. _size limit: https://github.com/scrapy/scrapy/issues/336
 .. _throttle bandwidth: https://github.com/scrapy/scrapy/issues/157
 .. _response streaming: https://github.com/scrapy/scrapy/issues/440
-
+.. _HTTP pipelining: https://en.wikipedia.org/wiki/HTTP_pipelining
 
 New Scrapy signal dispatching
 -----------------------------
