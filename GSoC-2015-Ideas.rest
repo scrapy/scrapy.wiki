@@ -33,7 +33,7 @@ Brief explanation     Scrapy currently supports many hooks and mechanisms for ex
 Expected results      Adding or removing extensions should be just a matter of adding or removing lines in a scrapy.cfg file. The implementation must be backward compatible with enabling extension the "old way" (ie. modifying settings directly).
 Required skills       Python, general understanding of Scrapy extensions desirable but not required
 Difficulty level      Easy
-Mentor(s)             |pablo|_
+Mentor(s)             |pablo|_, Julia Medina
 ====================  =================================
 
 .. _SEP-021: https://github.com/scrapy/scrapy/blob/master/sep/sep-021.rst
