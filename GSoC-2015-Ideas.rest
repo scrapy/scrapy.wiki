@@ -47,7 +47,7 @@ Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibilit
 Expected results      Scrapy testing suite should pass most tests and basic spider should work under Python 3.3, at least on Linux (ideally also on Mac/Windows).
 Required skills       Python 2 & 3, some Testing and Twisted background
 Difficulty level      Intermediate
-Mentor(s)             |mikhail|_, |julia|_
+Mentor(s)             |mikhail|_, |julia|_ |daniel_|
 ====================  ===========
 
 
