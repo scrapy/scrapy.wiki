@@ -87,3 +87,14 @@ Julia Medina
 Github          https://github.com/Curita
 Timezone        UTC-3
 =============== ======
+
+.. _Juan:
+
+Juan Riaza
+------------
+
+=============== ======
+IRC nickname    juanriaza
+Github          https://github.com/juanriaza
+Timezone        UTC+1
+=============== ======
