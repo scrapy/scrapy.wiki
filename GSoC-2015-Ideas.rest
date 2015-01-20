@@ -55,7 +55,7 @@ IPython IDE for Scrapy
 ----------------------
 
 ====================  ===========
-Brief explanation     Develop a better IPython + Scrapy integration that would display the HTML page inline in the console, provide some interactive widgets and run Python code against the results. IPython 2.0 release is not too far away, and it should provide a standard protocol for this. Here is a `scrapy-ipython`_ proof of concept demo.
+Brief explanation     Develop a better IPython + Scrapy integration that would display the HTML page inline in the console, provide some interactive widgets and run Python code against the results. Here is a `scrapy-ipython`_ proof of concept demo.
 Expected results      It should become possible to develop Scrapy spiders interactively and visually inside IPython notebooks
 Required skills       Python, JavaScript, HTML, Interface Design, Security
 Difficulty level      Advanced
