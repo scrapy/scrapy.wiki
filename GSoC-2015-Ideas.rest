@@ -33,7 +33,7 @@ Brief explanation     Scrapy currently supports many hooks and mechanisms for ex
 Expected results      Adding or removing extensions should be just a matter of adding or removing lines in a scrapy.cfg file. The implementation must be backward compatible with enabling extension the "old way" (ie. modifying settings directly).
 Required skills       Python, general understanding of Scrapy extensions desirable but not required
 Difficulty level      Easy
-Mentor(s)             |pablo|_, Julia Medina
+Mentor(s)             |pablo|_, |julia|_
 ====================  =================================
 
 .. _SEP-021: https://github.com/scrapy/scrapy/blob/master/sep/sep-021.rst
@@ -47,7 +47,7 @@ Brief explanation     Add Python 3.3 support to Scrapy, keeping 2.7 compatibilit
 Expected results      Scrapy testing suite should pass most tests and basic spider should work under Python 3.3, at least on Linux (ideally also on Mac/Windows).
 Required skills       Python 2 & 3, some Testing and Twisted background
 Difficulty level      Intermediate
-Mentor(s)             |mikhail|_, Julia Medina
+Mentor(s)             |mikhail|_, |julia|_
 ====================  ===========
 
 
@@ -137,7 +137,7 @@ Brief explanation     Profile and look for alternatives to the backend of our si
 Expected results      The new signal dispatching implemented, documented and tested, with backwards compatibility support.
 Required skills       Python
 Difficulty level      Easy
-Mentor(s)             |daniel|_, |pablo|_
+Mentor(s)             |daniel|_, |pablo|_, |julia|_
 ====================  ======================
 
 .. _pydispatcher: http://pydispatcher.sourceforge.net/
