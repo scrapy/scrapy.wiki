@@ -142,6 +142,19 @@ Mentor(s)             |daniel|_, |pablo|_, |julia|_
 
 .. _pydispatcher: http://pydispatcher.sourceforge.net/
 
+Asyncio support proof of concept
+--------------------------------
+
+====================  ======================
+Brief explanation     The `asyncio`_ library provides infrastructure for writing single-threaded concurrent code using coroutines, multiplexing I/O access over sockets and other resources, running network clients and servers, and other related primitives. We are looking to see how it fits into Scrapy architecture.
+Expected results      A simple proof of concept of an asyncio based Scrapy
+Required skills       Python
+Difficulty level      Advanced
+Mentor(s)             |juan|_
+====================  ======================
+
+.. _asyncio: https://docs.python.org/3/library/asyncio.html
+
 .. |daniel| replace:: Daniel Graña
 .. _daniel: GSoC-2015-Mentors#wiki-daniel
 
@@ -165,3 +178,6 @@ Mentor(s)             |daniel|_, |pablo|_, |julia|_
 
 .. |julia| replace:: Julia Medina
 .. _julia: GSoC-2015-Mentors#wiki-julia
+
+.. |juan| replace:: Juan Riaza
+.. _juan: GSoC-2015-Mentors#wiki-juan
