@@ -91,10 +91,21 @@ Timezone        UTC-3
 .. _Juan:
 
 Juan Riaza
-------------
+----------
 
 =============== ======
 IRC nickname    juanriaza
 Github          https://github.com/juanriaza
 Timezone        UTC+1
+=============== ======
+
+.. _Steven:
+
+Steven Almeroth
+---------------
+
+=============== ======
+IRC nickname    stav
+Github          https://github.com/stav
+Timezone        UTC-6
 =============== ======
