@@ -1,4 +1,4 @@
-## Catch up on March 5, 2015
+## Scrapy 1.0 Catch up on March 5, 2015
 
 _[Scrapy 1.0](/scrapy/scrapy/milestones/Scrapy%201.0) tickets review_
 
