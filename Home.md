@@ -97,7 +97,3 @@ See http://scrapy.org/companies/
 ## Scrapy Enhancement Proposals
 
 * SEPs are available in [scrapy/sep](https://github.com/scrapy/scrapy/tree/master/sep).
-
-## Maintainers Meetings
-Scrapy 1.0 Catch Ups:
-* [[Meeting Notes on March 5, 2015]]
