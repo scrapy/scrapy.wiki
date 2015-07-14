@@ -93,6 +93,7 @@ See http://scrapy.org/companies/
 ## Developer documentation
 
 * [[Scrapy Release Procedure]]
+* [[PY3: Twisted Dependencies]]
 
 ## Scrapy Enhancement Proposals
 
