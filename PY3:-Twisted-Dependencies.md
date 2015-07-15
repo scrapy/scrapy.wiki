@@ -1,5 +1,5 @@
-### [MOSTLY PORTED] twisted.internet.base
-There is an open issue: https://twistedmatrix.com/trac/ticket/7540
+### [PORTED] twisted.internet.base
+~~There is an open issue: https://twistedmatrix.com/trac/ticket/7540~~
 
 ##### ThreadedResolver
 * scrapy/resolver.py
