@@ -4,7 +4,9 @@ Scrapy is being ported to Python 3 using single-codebase approach. The goal is t
 
 Tests for Python 2.7 and 3.3 are executed on Travis CI after each commit. Not all Scrapy tests pass in Python 3, so there is a [py3-ignores.txt](https://github.com/scrapy/scrapy/blob/master/tests/py3-ignores.txt) file with a list of tests excluded in Python 3. It also acts as a TODO list.
 
-To contribute Python 3 support fixes pick a test from py3-ignores, then run it in Python 3 (e.g. `tox -e py34 -- tests/test_logformatter.py`), check failures, port the tested module, make sure tests are passing both in Python 2.7 and 3.x, remove the line from py3-ignores.txt and send a pull request.
+To contribute Python 3 support fixes pick a test from py3-ignores, then run it in Python 3 (e.g. `tox -e py34 -- tests/test_logformatter.py`), check failures, port the tested module, make sure tests are passing both in Python 2.7 and 3.x, remove the line from py3-ignores.txt and send a pull request. 
+
+See also: [Contributing to Scrapy](http://doc.scrapy.org/en/master/contributing.html).
 
 When porting, please try follow these rules:
 
