@@ -95,6 +95,7 @@ See http://scrapy.org/companies/
 
 * [[Scrapy Release Procedure]]
 * [[PY3: Twisted Dependencies]]
+* [[Python-3-Porting]]
 
 ## Scrapy Enhancement Proposals
 
