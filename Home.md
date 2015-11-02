@@ -82,6 +82,7 @@ Portuguese Slides:
 * [scrapyz](https://pypi.python.org/pypi/scrapyz) - Create simple spiders easily.
 * [Scrapy-related libraries on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=scrapy&submit=search)
 * [Scrapy_cn](https://github.com/addwork/scrapy_cn) - provided a demo to solve encoding problems(utf-8).
+* [elite-proxies-scrapy-middleware](https://github.com/garrylachman/elite-proxies-scrapy-middleware) - get new proxies from your EliteProxies account
 
 ## Companies using Scrapy
 
