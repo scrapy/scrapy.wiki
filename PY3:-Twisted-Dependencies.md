@@ -95,10 +95,10 @@ Interfaces use zope.interface which is already ported to Python 3.
 * scrapy/utils/response.py
 
 ##### [Partly Ported] client
-There are two open issues:
+~~There are two open issues:~~
 
-1. https://twistedmatrix.com/trac/ticket/7407
-2. https://twistedmatrix.com/trac/ticket/6197
+~~1. https://twistedmatrix.com/trac/ticket/7407~~  
+~~2. https://twistedmatrix.com/trac/ticket/6197~~
 
 * scrapy/core/downloader/webclient.py
 
