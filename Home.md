@@ -45,6 +45,8 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Scrapy: it GETs the web](http://pyvideo.org/video/1685/scrapy-it-gets-the-web) - PyCon US 2013 talk
 * [Installing Scrapy on Windows (video tutorial)](http://python.gofreetheme.com/python-4-installing-scrapy-on-windows/)
 * [Recursively scraping Craigslist](http://mherman.org/blog/2012/11/08/recursively-scraping-web-pages-with-scrapy/) (includes video) - Nov 8, 2012
+* [Scraping the Web with Scrapy](https://www.youtube.com/watch?v=eD8XVXLlUTE)
+* [Karthik Ananth: Scrapy Workshop](https://www.youtube.com/watch?v=0VssOTV5eoc)
 * [Scrapy / Python playlist on Youtube channel](http://www.youtube.com/playlist?list=PL51BA5190961CFEE3)
 
 ## Slides
