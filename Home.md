@@ -15,6 +15,13 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 These are guides contributed by the Scrapy community. If you know of any guide not included here please feel free to add it.
 
 * [Extracting data from websites using Scrapy](https://medium.com/@kaismh/extracting-data-from-websites-using-scrapy-e1e1e357651a) - April 29, 2016
+* [Scrapy Tips from the Pros series](https://blog.scrapinghub.com/category/scrapy-tips-from-the-pros/):
+
+    * [January 2016](https://blog.scrapinghub.com/2016/01/19/scrapy-tips-from-the-pros-part-1/): extracting microdata, parsing JavaScript code snippets
+    * [February 2016](https://blog.scrapinghub.com/2016/02/24/scrapy-tips-from-the-pros-february-2016-edition/): SitemapSpider, per-spider settings
+    * [March 2016](https://blog.scrapinghub.com/2016/03/23/scrapy-tips-from-the-pros-march-2016-edition/): multiple sessions with cookiejars, fallback XPath/CSS selectors
+    * [April 2016](https://blog.scrapinghub.com/2016/04/20/scrapy-tips-from-the-pros-april-2016-edition/): dealing with ASP.Net pages
+
 * [Building a web crawler with Scrapy](http://blog.siliconstraits.vn/building-web-crawler-scrapy/) - September 6, 2013
 * [Scrapy after the tutorials - Part 1](http://bgrva.github.io/blog/2014/03/04/scrapy-after-tutorials-part-1/) and [Part 2](https://bgrva.github.io/blog/2014/03/08/scrapy-after-tutorials-part-2/) - March 8, 2014
 * [How to do basic web scraping using Scrapy on a Windows Azure virtual machine](http://sertacozercan.com/2013/08/how-to-do-basic-web-scraping-using-scrapy-on-windows-azure/) - August 19, 2013
