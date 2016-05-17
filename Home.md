@@ -6,6 +6,7 @@ If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy
 
 ## Google Summer of Code
 
+* [GSoC 2016](http://gsoc2016.scrapinghub.com/)
 * [GSoC 2015](http://gsoc2015.scrapinghub.com/)
 * [[GSoC 2014]]
 
