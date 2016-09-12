@@ -48,7 +48,7 @@ These are guides contributed by the Scrapy community. If you know of any guide n
 * [Web Scraping With Scrapy and MongoDB - Part 1](https://realpython.com/blog/python/web-scraping-with-scrapy-and-mongodb/) and [Part 2](https://realpython.com/blog/python/web-scraping-and-crawling-with-scrapy-and-mongodb/) - updated September 2015
 
 ## Books
-* [Learning Scrapy](https://www.packtpub.com/big-data-and-business-intelligence/learning-scrapy) - Learn the art of efficient web scraping and crawling with Python
+* [Learning Scrapy](https://www.packtpub.com/big-data-and-business-intelligence/learning-scrapy) - ISBN 139781784399788, 270 pages Packt (Jan 2016)
 
 
 ## Videos
