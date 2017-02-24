@@ -4,6 +4,10 @@ See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://
 
 If you're new to Scrapy, start by reading [Scrapy at a glance](http://doc.scrapy.org/en/latest/intro/overview.html).
 
+## Course (Online)
+
+* [Scrapy: Powerful Web Scraping & Crawling with Python](https://www.udemy.com/scrapy-tutorial-web-scraping-with-python/?couponCode=GITHUB-SCRAPY)
+
 ## Google Summer of Code
 
 * [GSoC 2016](http://gsoc2016.scrapinghub.com/)
