@@ -1,4 +1,4 @@
-See also: [Scrapy homepage](http://scrapy.org), [Official documentation](http://doc.scrapy.org), [Scrapy snippets on Snipplr](http://snipplr.com/users/scrapy/tags/scrapy/)
+See also: [Scrapy homepage](https://scrapy.org), [Official documentation](http://doc.scrapy.org), [Scrapy snippets on Snipplr](http://snipplr.com/users/scrapy/tags/scrapy/)
 
 ## Getting started
 
