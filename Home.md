@@ -29,25 +29,7 @@ Check https://scrapy.org/resources/.
 
 ## Slides
 
-English slides:
-* [Scrapy - a flexible crawler to power your search](https://docs.google.com/presentation/d/1fzCPcr2_3P509XuLDC3WunsX-sxo4vF9Lm68bNfuy30/) - give by Shane Evans in Feb 2013 Cambridge Search Meetup
-* [Web Crawling & Metadata Extraction in Python](https://speakerdeck.com/amontalenti/web-crawling-and-metadata-extraction-in-python)
-* [Crawling the web for fun and profit](http://www.slideshare.net/federicof/crawling-the-web-for-fun-and-profit)
-* [Scrapy for dummies](http://www.slideshare.net/previa/scrapyfordummies-15277988)
-* [Web scraping 1 2-3 with python + scrapy (Summer BarCampHK 2012 version)](http://www.slideshare.net/sammyfung/web-scraping-1-23-with-python-scrapy-summer-barcamphk-2012-version)
-* [Collecting web information with open source tools](http://www.slideshare.net/sammyfung/collecting-web-information-with-open-source-tools)
-* [When big data meet python @ COSCUP 2012](http://www.slideshare.net/jimmy_lai/when-big-data-meet-python)
-* [How to scrape any website's content using Scrapy](http://scribd.com/doc/153755386/How-to-Scrap-Any-Website-s-content-using-Scrapy)
-
-Spanish slides:
-* [Scrapy workshop](http://www.slideshare.net/dbertinat1/scrapy)
-* [Scrapy - an agile framework for web spider development](https://docs.google.com/presentation/d/1oNCZPxXQTmWFbtaMGRwrnNd20MIB5ecRwNrRISJjRk4/edit)
-
-Chinese slides:
-* [Scrapy+WebKit+MySQL+Redis integration](http://www.slideshare.net/zenyuhao/ss-7188268)
-
-Portuguese Slides:
-* [Scrapy in five minutes](http://slid.es/legiao/scrapy-portuguese)
+Check https://scrapy.org/resources/.
 
 ## Projects, tools and libraries using Scrapy
 
