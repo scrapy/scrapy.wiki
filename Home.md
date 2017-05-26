@@ -14,22 +14,14 @@ Check https://scrapy.org/resources/.
 * [GSoC 2015](http://gsoc2015.scrapinghub.com/)
 * [[GSoC 2014]]
 
-## Articles & blog posts
+## Scrappy help docs and resources
 
-Check https://scrapy.org/resources/.
+Check https://scrapy.org/resources/ 
 
-## Books
-
-Check https://scrapy.org/resources/.
-
-
-## Videos
-
-Check https://scrapy.org/resources/.
-
-## Slides
-
-Check https://scrapy.org/resources/.
+- Articles & blog posts
+- Books
+- Videos
+- Slides
 
 ## Projects, tools and libraries using Scrapy
 
