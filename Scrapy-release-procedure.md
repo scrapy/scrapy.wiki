@@ -61,7 +61,6 @@ $ git push origin master
 ## scrapy.org website
 
  * Update [scrapy versions](https://github.com/scrapy/scrapy.github.io/blob/master/_data/scrapy.yml)
- * Update [timeline](https://github.com/scrapy/scrapy.github.io/blob/master/timeline.html) page
 
 ## Send announcement
 
