@@ -67,7 +67,7 @@ For new major and minor versions:
 
     1.  Go to https://readthedocs.org/projects/scrapy/versions/
 
-    2.  Find the entry of the new *branch* (not *tag*) under **Inactive Versions**, at the bottom of the page, and select **Edit.
+    2.  Find the entry of the new *branch* (not *tag*) under **Inactive Versions**, at the bottom of the page, and select **Edit**.
 
     3.  Mark the *Active* checkbox, and select **Save**.
 
