@@ -88,11 +88,17 @@ Create a Github release entry, with a description including the highlights from
 the release notes and a link to the release notes of the new version in Read
 the Docs.
 
+This step can be skipped in the case of new tags created just to trigger
+re-packagings in the Python Package Index.
+
 ## scrapy.org website
 
 Update [scrapy versions](https://github.com/scrapy/scrapy.github.io/blob/master/_data/scrapy.yml)
 
 ## Send announcements
+
+In the case or major and minor versions, or patch versions that users
+should install with urgency (e.g. patch versions fixing security issues):
 
 *   Leave a message in the `#scrapy` IRC channel with a link to the release
     notes
