@@ -109,7 +109,7 @@ should install with urgency (e.g. patch versions fixing security issues):
     that links to the release notes.
 
 *   Tweet from [@ScrapyProject](https://twitter.com/ScrapyProject) with a link
-    to the release notes.
+    to the release notes. (only for major and minor versions)
 
 ## Update Conda packages
 
