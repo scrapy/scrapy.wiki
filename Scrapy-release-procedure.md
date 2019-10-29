@@ -63,7 +63,7 @@ end of the Python 2.7 job of the tag build.
 
 However, high-level requirements like supported Python versions or
 operating system families should be updated in the
-[Python PackageIndex](https://pypi.org/project/Scrapy/) if they
+[Python Package Index](https://pypi.org/project/Scrapy/) if they
 change in the Scrapy version being released.
 
 ## Read the Docs
