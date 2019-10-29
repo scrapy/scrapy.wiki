@@ -61,11 +61,6 @@ New Scrapy versions are automatically deployed on the
 [Travis CI](https://travis-ci.org/scrapy/scrapy/builds), at the
 end of the Python 2.7 job of the tag build.
 
-However, high-level requirements like supported Python versions or
-operating system families should be updated in the
-[Python Package Index](https://pypi.org/project/Scrapy/) if they
-change in the Scrapy version being released.
-
 ## Read the Docs
 
 For new major and minor versions:
