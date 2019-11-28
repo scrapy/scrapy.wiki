@@ -50,7 +50,7 @@ See http://scrapy.org/companies/
 ## Developer documentation
 
 * [[Scrapy Release Procedure]]
-* [[PY3: Twisted Dependencies]]
+* [[Asyncio use cases]]
 
 ## Scrapy Enhancement Proposals
 
