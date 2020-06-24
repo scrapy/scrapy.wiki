@@ -81,7 +81,7 @@ For new major and minor versions:
 
 ## Github release
 
-Create a Github release entry, with a description including the highlights from
+Create a [Github release entry](https://github.com/scrapy/scrapy/releases), with a description including the highlights from
 the release notes and a link to the release notes of the new version in Read
 the Docs.
 
