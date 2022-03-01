@@ -150,7 +150,6 @@ If you’ve released a patch version, you should cherry-pick the required commit
 
 To avoid the risk of CI suddenly failing and confusing pull request authors, we freeze some CI packages:
 
-- bandit
 - flake8
 - pylint
 - pytest-cov
