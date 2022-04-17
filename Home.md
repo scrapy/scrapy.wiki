@@ -14,7 +14,7 @@ Check https://scrapy.org/resources/.
 * [GSoC 2015](http://gsoc2015.scrapinghub.com/)
 * [[GSoC 2014]]
 
-## Scrappy help docs and resources
+## Scrapy help docs and resources
 
 Check https://scrapy.org/resources/ 
 
