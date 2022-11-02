@@ -141,7 +141,7 @@ it, even though the GitHub online editor).
 
 ## Merge into the main branch
 
-If you’ve released a patch version, you should merge its branch into the main branch, making sure you exclude version-bumping changes (`git merge --no-commit`).
+If you’ve released a patch version, you should merge its branch into the main branch (making sure you exclude version-bumping changes with e.g. `git merge --no-commit` if the version in master is higher than the released one).
 
 ## Prepare the new Scrapy Cloud stack
 
