@@ -100,10 +100,6 @@ the Docs.
 This step can be skipped in the case of new tags created just to trigger
 re-packagings in the Python Package Index.
 
-## scrapy.org website
-
-??
-
 ## Send announcements
 
 In the case or major and minor versions, or patch versions that users
